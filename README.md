@@ -10,7 +10,7 @@
 - [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (3 days ago)
 - [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana (3 days ago)
 - [DrFaust92/chocolatey-packages](https://github.com/DrFaust92/chocolatey-packages) - [ARCHIVED] Chocolatey sources for multiple packages (unmaintained) (3 days ago)
-- [kubernetes/kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) - Add-on agent to generate and expose cluster-level metrics. (4 days ago)
+- [akuity/kargo](https://github.com/akuity/kargo) - Application lifecycle orchestration (4 days ago)
 - [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (4 days ago)
 
 #### 🌱 My latest projects
@@ -28,8 +28,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([nominatim-6.7.0](https://github.com/robjuz/helm-charts/releases/tag/nominatim-6.7.0), today) - 
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.1](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.1), today) - Jenkins helm charts
-- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([nominatim-6.6.0](https://github.com/robjuz/helm-charts/releases/tag/nominatim-6.6.0), today) - 
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-smartctl-exporter-0.19.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-smartctl-exporter-0.19.3), 1 day ago) - Prometheus community Helm charts
 - [akuity/kargo](https://github.com/akuity/kargo) ([v1.11.12](https://github.com/akuity/kargo/releases/tag/v1.11.12), 1 day ago) - Application lifecycle orchestration
@@ -40,7 +40,8 @@
 - [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.56.0-alpha](https://github.com/robusta-dev/robusta/releases/tag/0.56.0-alpha), 2 days ago) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
 
 #### 🔨 My recent Pull Requests
-- [fix(nominatim): don't restart the pods on chart-only upgrades](https://github.com/robjuz/helm-charts/pull/249) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
+- [Fix the Helm chart PodDisruptionBudget when maxUnavailable is set](https://github.com/strimzi/strimzi-kafka-operator/pull/13440) on [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) (today)
+- [fix(nominatim): NetworkPolicy render error, pinned curl, stable pod template, graceful shutdown and small fixes](https://github.com/robjuz/helm-charts/pull/249) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
 - [fix(nominatim): pin the curl image used by the download init containers](https://github.com/robjuz/helm-charts/pull/248) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
 - [fix(nominatim): render the ingress NetworkPolicy without a metrics value](https://github.com/robjuz/helm-charts/pull/247) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
 - [fix(charts): scope cert-controller secrets and leases to its namespace and drop unused endpoints](https://github.com/external-secrets/external-secrets/pull/7370) on [external-secrets/external-secrets](https://github.com/external-secrets/external-secrets) (today)
@@ -49,7 +50,6 @@
 - [fix(helm): drop the unused cainjector-leader-election-core lease from RBAC](https://github.com/cert-manager/cert-manager/pull/9667) on [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) (today)
 - [fix(rbac): only allow reading pods in the release namespace](https://github.com/traefik/traefik-helm-chart/pull/2133) on [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) (today)
 - [Add revisionHistoryLimit to the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9922) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (today)
-- [Shut down gracefully on SIGTERM](https://github.com/percona/mongodb_exporter/pull/1432) on [percona/mongodb_exporter](https://github.com/percona/mongodb_exporter) (today)
 
 
 

@@ -1,4 +1,5 @@
-- [fix(nominatim): don't restart the pods on chart-only upgrades](https://github.com/robjuz/helm-charts/pull/249) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
+- [Fix the Helm chart PodDisruptionBudget when maxUnavailable is set](https://github.com/strimzi/strimzi-kafka-operator/pull/13440) on [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) (today)
+- [fix(nominatim): NetworkPolicy render error, pinned curl, stable pod template, graceful shutdown and small fixes](https://github.com/robjuz/helm-charts/pull/249) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
 - [fix(nominatim): pin the curl image used by the download init containers](https://github.com/robjuz/helm-charts/pull/248) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
 - [fix(nominatim): render the ingress NetworkPolicy without a metrics value](https://github.com/robjuz/helm-charts/pull/247) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
 - [fix(charts): scope cert-controller secrets and leases to its namespace and drop unused endpoints](https://github.com/external-secrets/external-secrets/pull/7370) on [external-secrets/external-secrets](https://github.com/external-secrets/external-secrets) (today)
@@ -7,4 +8,3 @@
 - [fix(helm): drop the unused cainjector-leader-election-core lease from RBAC](https://github.com/cert-manager/cert-manager/pull/9667) on [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) (today)
 - [fix(rbac): only allow reading pods in the release namespace](https://github.com/traefik/traefik-helm-chart/pull/2133) on [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) (today)
 - [Add revisionHistoryLimit to the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9922) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (today)
-- [Shut down gracefully on SIGTERM](https://github.com/percona/mongodb_exporter/pull/1432) on [percona/mongodb_exporter](https://github.com/percona/mongodb_exporter) (today)
