@@ -28,12 +28,12 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.2), today) - Jenkins helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.3.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.3.0), today) - 
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([nominatim-6.7.0](https://github.com/robjuz/helm-charts/releases/tag/nominatim-6.7.0), today) - 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.1](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.1), today) - Jenkins helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-smartctl-exporter-0.19.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-smartctl-exporter-0.19.3), 1 day ago) - Prometheus community Helm charts
 - [akuity/kargo](https://github.com/akuity/kargo) ([v1.11.12](https://github.com/akuity/kargo/releases/tag/v1.11.12), 1 day ago) - Application lifecycle orchestration
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.2.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.2.1), 1 day ago) - 
 - [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.8.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.8.0), 1 day ago) - Atlantis Helm Chart
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.21](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.21), 1 day ago) - 
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.7.1](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.7.1), 2 days ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
