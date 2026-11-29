@@ -3,15 +3,15 @@
 #### 👷 Check out what I'm currently working on
 
 - [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (today)
+- [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) - Apache Kafka® running on Kubernetes (today)
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) -  (1 day ago)
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (3 days ago)
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) -  (3 days ago)
-- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana (4 days ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (3 days ago)
 - [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (4 days ago)
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - ArgoProj Helm Charts (4 days ago)
 - [DrFaust92/chocolatey-packages](https://github.com/DrFaust92/chocolatey-packages) - [ARCHIVED] Chocolatey sources for multiple packages (unmaintained) (4 days ago)
-- [akuity/kargo](https://github.com/akuity/kargo) - Application lifecycle orchestration (5 days ago)
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana (4 days ago)
 
 #### 🌱 My latest projects
 
@@ -28,28 +28,28 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.3](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.3), today) - Jenkins helm charts
+- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.8.0](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.8.0), today) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) ([v0.18.0](https://github.com/jianyuan/terraform-provider-sentry/releases/tag/v0.18.0), today) - Terraform provider for Sentry
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.2.2](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.2.2), today) - Prometheus community Helm charts
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.129.3](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.129.3), today) - OpenTelemetry Helm Charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.2), 1 day ago) - Jenkins helm charts
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.3.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.3.0), 1 day ago) - 
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([nominatim-6.7.0](https://github.com/robjuz/helm-charts/releases/tag/nominatim-6.7.0), 1 day ago) - 
 - [akuity/kargo](https://github.com/akuity/kargo) ([v1.11.12](https://github.com/akuity/kargo/releases/tag/v1.11.12), 2 days ago) - Application lifecycle orchestration
 - [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.8.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.8.0), 2 days ago) - Atlantis Helm Chart
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.21](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.21), 2 days ago) - 
-- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.7.1](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.7.1), 3 days ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
 
 #### 🔨 My recent Pull Requests
-- [Fix the Helm chart PodDisruptionBudget when maxUnavailable is set](https://github.com/strimzi/strimzi-kafka-operator/pull/13440) on [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) (today)
-- [fix(nominatim): NetworkPolicy render error, pinned curl, stable pod template, graceful shutdown and small fixes](https://github.com/robjuz/helm-charts/pull/249) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (1 day ago)
-- [fix(nominatim): pin the curl image used by the download init containers](https://github.com/robjuz/helm-charts/pull/248) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (1 day ago)
-- [fix(nominatim): render the ingress NetworkPolicy without a metrics value](https://github.com/robjuz/helm-charts/pull/247) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (1 day ago)
-- [fix(charts): scope cert-controller secrets and leases to its namespace and drop unused endpoints](https://github.com/external-secrets/external-secrets/pull/7370) on [external-secrets/external-secrets](https://github.com/external-secrets/external-secrets) (1 day ago)
-- [fix(controller): don't hang on shutdown when workers never start, and let HTTP servers drain](https://github.com/argoproj/argo-rollouts/pull/5232) on [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) (1 day ago)
-- [feat(chart): add a liveness probe to the trust-manager container](https://github.com/cert-manager/trust-manager/pull/1168) on [cert-manager/trust-manager](https://github.com/cert-manager/trust-manager) (1 day ago)
-- [fix(helm): drop the unused cainjector-leader-election-core lease from RBAC](https://github.com/cert-manager/cert-manager/pull/9667) on [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) (1 day ago)
-- [fix(rbac): only allow reading pods in the release namespace](https://github.com/traefik/traefik-helm-chart/pull/2133) on [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) (1 day ago)
-- [Add revisionHistoryLimit to the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9922) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (1 day ago)
+- [feat(chart): add extraEnv for the exporter container](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/223) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
+- [perf(pod): trim pod informer objects, drop resync](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/222) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
+- [feat(sentry_cron_monitor): manage slug and explain seat-limit disable](https://github.com/jianyuan/terraform-provider-sentry/pull/1051) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
+- [fix(sentry_key): apply javascript loader script options on create](https://github.com/jianyuan/terraform-provider-sentry/pull/1050) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
+- [fix(sentry_integration_pagerduty, sentry_integration_opsgenie): serialize service table updates](https://github.com/jianyuan/terraform-provider-sentry/pull/1049) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
+- [fix(sentry_issue_alert): allow unknown values in sentry app action settings](https://github.com/jianyuan/terraform-provider-sentry/pull/1048) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
+- [Trim leader-election Role to the permissions it uses](https://github.com/rabbitmq/messaging-topology-operator/pull/1317) on [rabbitmq/messaging-topology-operator](https://github.com/rabbitmq/messaging-topology-operator) (today)
+- [Keep automountServiceAccountToken from the StatefulSet override](https://github.com/rabbitmq/cluster-operator/pull/2318) on [rabbitmq/cluster-operator](https://github.com/rabbitmq/cluster-operator) (today)
+- [Lock the Python dependencies with uv and drop the build tools](https://github.com/mediagis/nominatim-docker/pull/665) on [mediagis/nominatim-docker](https://github.com/mediagis/nominatim-docker) (today)
+- [fix(nominatim): keep DSN passwords containing '=' intact, and give the warm step the timeouts it needs](https://github.com/robjuz/helm-charts/pull/251) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
 
 
 
