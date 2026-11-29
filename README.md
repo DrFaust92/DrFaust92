@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (today)
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) -  (1 day ago)
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (3 days ago)
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) -  (3 days ago)
-- [DrFaust92/chocolatey-packages](https://github.com/DrFaust92/chocolatey-packages) - [ARCHIVED] Chocolatey sources for multiple packages (unmaintained) (4 days ago)
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana (4 days ago)
 - [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (4 days ago)
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - ArgoProj Helm Charts (4 days ago)
-- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana (4 days ago)
-- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (5 days ago)
+- [DrFaust92/chocolatey-packages](https://github.com/DrFaust92/chocolatey-packages) - [ARCHIVED] Chocolatey sources for multiple packages (unmaintained) (4 days ago)
 - [akuity/kargo](https://github.com/akuity/kargo) - Application lifecycle orchestration (5 days ago)
 
 #### 🌱 My latest projects
@@ -28,9 +28,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.2.2](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.2.2), today) - Prometheus community Helm charts
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.129.3](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.129.3), today) - OpenTelemetry Helm Charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.2.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.2.1), today) - Prometheus community Helm charts
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.2), 1 day ago) - Jenkins helm charts
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.3.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.3.0), 1 day ago) - 
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([nominatim-6.7.0](https://github.com/robjuz/helm-charts/releases/tag/nominatim-6.7.0), 1 day ago) - 
@@ -41,11 +41,11 @@
 
 #### 🔨 My recent Pull Requests
 - [Fix the Helm chart PodDisruptionBudget when maxUnavailable is set](https://github.com/strimzi/strimzi-kafka-operator/pull/13440) on [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) (today)
-- [fix(nominatim): NetworkPolicy render error, pinned curl, stable pod template, graceful shutdown and small fixes](https://github.com/robjuz/helm-charts/pull/249) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
-- [fix(nominatim): pin the curl image used by the download init containers](https://github.com/robjuz/helm-charts/pull/248) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
-- [fix(nominatim): render the ingress NetworkPolicy without a metrics value](https://github.com/robjuz/helm-charts/pull/247) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
-- [fix(charts): scope cert-controller secrets and leases to its namespace and drop unused endpoints](https://github.com/external-secrets/external-secrets/pull/7370) on [external-secrets/external-secrets](https://github.com/external-secrets/external-secrets) (today)
-- [fix(controller): don't hang on shutdown when workers never start, and let HTTP servers drain](https://github.com/argoproj/argo-rollouts/pull/5232) on [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) (today)
+- [fix(nominatim): NetworkPolicy render error, pinned curl, stable pod template, graceful shutdown and small fixes](https://github.com/robjuz/helm-charts/pull/249) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (1 day ago)
+- [fix(nominatim): pin the curl image used by the download init containers](https://github.com/robjuz/helm-charts/pull/248) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (1 day ago)
+- [fix(nominatim): render the ingress NetworkPolicy without a metrics value](https://github.com/robjuz/helm-charts/pull/247) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (1 day ago)
+- [fix(charts): scope cert-controller secrets and leases to its namespace and drop unused endpoints](https://github.com/external-secrets/external-secrets/pull/7370) on [external-secrets/external-secrets](https://github.com/external-secrets/external-secrets) (1 day ago)
+- [fix(controller): don't hang on shutdown when workers never start, and let HTTP servers drain](https://github.com/argoproj/argo-rollouts/pull/5232) on [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) (1 day ago)
 - [feat(chart): add a liveness probe to the trust-manager container](https://github.com/cert-manager/trust-manager/pull/1168) on [cert-manager/trust-manager](https://github.com/cert-manager/trust-manager) (1 day ago)
 - [fix(helm): drop the unused cainjector-leader-election-core lease from RBAC](https://github.com/cert-manager/cert-manager/pull/9667) on [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) (1 day ago)
 - [fix(rbac): only allow reading pods in the release namespace](https://github.com/traefik/traefik-helm-chart/pull/2133) on [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) (1 day ago)
