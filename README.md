@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) -  (today)
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) -  (1 day ago)
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 days ago)
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) -  (2 days ago)
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - ArgoProj Helm Charts (3 days ago)
-- [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (3 days ago)
-- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana (3 days ago)
-- [DrFaust92/chocolatey-packages](https://github.com/DrFaust92/chocolatey-packages) - [ARCHIVED] Chocolatey sources for multiple packages (unmaintained) (3 days ago)
-- [akuity/kargo](https://github.com/akuity/kargo) - Application lifecycle orchestration (4 days ago)
-- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (4 days ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (3 days ago)
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) -  (3 days ago)
+- [DrFaust92/chocolatey-packages](https://github.com/DrFaust92/chocolatey-packages) - [ARCHIVED] Chocolatey sources for multiple packages (unmaintained) (4 days ago)
+- [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (4 days ago)
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - ArgoProj Helm Charts (4 days ago)
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana (4 days ago)
+- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (5 days ago)
+- [akuity/kargo](https://github.com/akuity/kargo) - Application lifecycle orchestration (5 days ago)
 
 #### 🌱 My latest projects
 
@@ -28,16 +28,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.2), today) - Jenkins helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.3.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.3.0), today) - 
-- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([nominatim-6.7.0](https://github.com/robjuz/helm-charts/releases/tag/nominatim-6.7.0), today) - 
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.129.3](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.129.3), today) - OpenTelemetry Helm Charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-smartctl-exporter-0.19.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-smartctl-exporter-0.19.3), 1 day ago) - Prometheus community Helm charts
-- [akuity/kargo](https://github.com/akuity/kargo) ([v1.11.12](https://github.com/akuity/kargo/releases/tag/v1.11.12), 1 day ago) - Application lifecycle orchestration
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.8.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.8.0), 1 day ago) - Atlantis Helm Chart
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.21](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.21), 1 day ago) - 
-- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.7.1](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.7.1), 2 days ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
-- [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.56.0-alpha](https://github.com/robusta-dev/robusta/releases/tag/0.56.0-alpha), 2 days ago) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.2.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.2.1), today) - Prometheus community Helm charts
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.2), 1 day ago) - Jenkins helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.3.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.3.0), 1 day ago) - 
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([nominatim-6.7.0](https://github.com/robjuz/helm-charts/releases/tag/nominatim-6.7.0), 1 day ago) - 
+- [akuity/kargo](https://github.com/akuity/kargo) ([v1.11.12](https://github.com/akuity/kargo/releases/tag/v1.11.12), 2 days ago) - Application lifecycle orchestration
+- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.8.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.8.0), 2 days ago) - Atlantis Helm Chart
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.21](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.21), 2 days ago) - 
+- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.7.1](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.7.1), 3 days ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
 
 #### 🔨 My recent Pull Requests
 - [Fix the Helm chart PodDisruptionBudget when maxUnavailable is set](https://github.com/strimzi/strimzi-kafka-operator/pull/13440) on [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) (today)
@@ -46,10 +46,10 @@
 - [fix(nominatim): render the ingress NetworkPolicy without a metrics value](https://github.com/robjuz/helm-charts/pull/247) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
 - [fix(charts): scope cert-controller secrets and leases to its namespace and drop unused endpoints](https://github.com/external-secrets/external-secrets/pull/7370) on [external-secrets/external-secrets](https://github.com/external-secrets/external-secrets) (today)
 - [fix(controller): don't hang on shutdown when workers never start, and let HTTP servers drain](https://github.com/argoproj/argo-rollouts/pull/5232) on [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) (today)
-- [feat(chart): add a liveness probe to the trust-manager container](https://github.com/cert-manager/trust-manager/pull/1168) on [cert-manager/trust-manager](https://github.com/cert-manager/trust-manager) (today)
-- [fix(helm): drop the unused cainjector-leader-election-core lease from RBAC](https://github.com/cert-manager/cert-manager/pull/9667) on [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) (today)
-- [fix(rbac): only allow reading pods in the release namespace](https://github.com/traefik/traefik-helm-chart/pull/2133) on [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) (today)
-- [Add revisionHistoryLimit to the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9922) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (today)
+- [feat(chart): add a liveness probe to the trust-manager container](https://github.com/cert-manager/trust-manager/pull/1168) on [cert-manager/trust-manager](https://github.com/cert-manager/trust-manager) (1 day ago)
+- [fix(helm): drop the unused cainjector-leader-election-core lease from RBAC](https://github.com/cert-manager/cert-manager/pull/9667) on [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) (1 day ago)
+- [fix(rbac): only allow reading pods in the release namespace](https://github.com/traefik/traefik-helm-chart/pull/2133) on [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) (1 day ago)
+- [Add revisionHistoryLimit to the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9922) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (1 day ago)
 
 
 
