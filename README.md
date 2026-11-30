@@ -2,15 +2,15 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) - Prometheus ephemeral storage metrics exporter (today)
+- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (today)
 - [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) - Apache Kafka® running on Kubernetes (1 day ago)
 - [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (1 day ago)
-- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) - Prometheus ephemeral storage metrics exporter (1 day ago)
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (2 days ago)
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) -  (2 days ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (4 days ago)
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) -  (4 days ago)
 - [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (5 days ago)
-- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana (5 days ago)
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - ArgoProj Helm Charts (5 days ago)
 
 #### 🌱 My latest projects
@@ -28,18 +28,20 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.56.0](https://github.com/robusta-dev/robusta/releases/tag/0.56.0), today) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.5.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.5.0), today) - 
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.2](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.2), today) - ArgoProj Helm Charts
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.3.0-weekly.423](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.3.0-weekly.423), today) - 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.5](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.5), today) - Jenkins helm charts
+- [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.49.0](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.49.0), today) - SRE Agent - CNCF Sandbox Project
+- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) ([1.21.5](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/releases/tag/1.21.5), today) - Prometheus ephemeral storage metrics exporter
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.3](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.3), 1 day ago) - Jenkins helm charts
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.8.0](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.8.0), 1 day ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) ([v0.18.0](https://github.com/jianyuan/terraform-provider-sentry/releases/tag/v0.18.0), 1 day ago) - Terraform provider for Sentry
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.2.2](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.2.2), 1 day ago) - Prometheus community Helm charts
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.129.3](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.129.3), 1 day ago) - OpenTelemetry Helm Charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.3.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.3.0), 2 days ago) - 
-- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([nominatim-6.7.0](https://github.com/robjuz/helm-charts/releases/tag/nominatim-6.7.0), 2 days ago) - 
-- [akuity/kargo](https://github.com/akuity/kargo) ([v1.11.12](https://github.com/akuity/kargo/releases/tag/v1.11.12), 3 days ago) - Application lifecycle orchestration
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.8.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.8.0), 3 days ago) - Atlantis Helm Chart
 
 #### 🔨 My recent Pull Requests
+- [feat(atlantis): make the probe paths configurable](https://github.com/runatlantis/helm-charts/pull/628) on [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) (today)
+- [fix(node): tolerate transient stats query failures before evicting a node](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/230) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
 - [fix(chart): drop tpl from containerSecurityContext](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/225) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
 - [feat(chart): add extraEnv for the exporter container](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/223) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
 - [perf(pod): trim pod informer objects, drop resync](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/222) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
@@ -48,8 +50,6 @@
 - [fix(sentry_integration_pagerduty, sentry_integration_opsgenie): serialize service table updates](https://github.com/jianyuan/terraform-provider-sentry/pull/1049) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
 - [fix(sentry_issue_alert): allow unknown values in sentry app action settings](https://github.com/jianyuan/terraform-provider-sentry/pull/1048) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
 - [Trim leader-election Role to the permissions it uses](https://github.com/rabbitmq/messaging-topology-operator/pull/1317) on [rabbitmq/messaging-topology-operator](https://github.com/rabbitmq/messaging-topology-operator) (today)
-- [Keep automountServiceAccountToken from the StatefulSet override](https://github.com/rabbitmq/cluster-operator/pull/2318) on [rabbitmq/cluster-operator](https://github.com/rabbitmq/cluster-operator) (today)
-- [Lock the Python dependencies with uv and drop the build tools](https://github.com/mediagis/nominatim-docker/pull/665) on [mediagis/nominatim-docker](https://github.com/mediagis/nominatim-docker) (today)
 
 
 
