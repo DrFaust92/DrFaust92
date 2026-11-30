@@ -1,3 +1,4 @@
+- [fix(chart): drop tpl from containerSecurityContext](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/225) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
 - [feat(chart): add extraEnv for the exporter container](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/223) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
 - [perf(pod): trim pod informer objects, drop resync](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/222) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
 - [feat(sentry_cron_monitor): manage slug and explain seat-limit disable](https://github.com/jianyuan/terraform-provider-sentry/pull/1051) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
@@ -7,4 +8,3 @@
 - [Trim leader-election Role to the permissions it uses](https://github.com/rabbitmq/messaging-topology-operator/pull/1317) on [rabbitmq/messaging-topology-operator](https://github.com/rabbitmq/messaging-topology-operator) (today)
 - [Keep automountServiceAccountToken from the StatefulSet override](https://github.com/rabbitmq/cluster-operator/pull/2318) on [rabbitmq/cluster-operator](https://github.com/rabbitmq/cluster-operator) (today)
 - [Lock the Python dependencies with uv and drop the build tools](https://github.com/mediagis/nominatim-docker/pull/665) on [mediagis/nominatim-docker](https://github.com/mediagis/nominatim-docker) (today)
-- [fix(nominatim): keep DSN passwords containing '=' intact, and give the warm step the timeouts it needs](https://github.com/robjuz/helm-charts/pull/251) on [robjuz/helm-charts](https://github.com/robjuz/helm-charts) (today)
