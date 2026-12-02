@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) - Prometheus ephemeral storage metrics exporter (today)
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (1 day ago)
-- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (1 day ago)
-- [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) - Blackbox prober exporter (1 day ago)
-- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (2 days ago)
-- [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) - Apache Kafka® running on Kubernetes (2 days ago)
-- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) -  (3 days ago)
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (3 days ago)
-- [backube/snapscheduler](https://github.com/backube/snapscheduler) - Scheduled snapshots for Kubernetes persistent volumes (4 days ago)
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) -  (5 days ago)
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
+- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) - Prometheus ephemeral storage metrics exporter (1 day ago)
+- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (2 days ago)
+- [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) - Blackbox prober exporter (2 days ago)
+- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (2 days ago)
+- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (3 days ago)
+- [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) - Apache Kafka® running on Kubernetes (3 days ago)
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) -  (4 days ago)
+- [backube/snapscheduler](https://github.com/backube/snapscheduler) - Scheduled snapshots for Kubernetes persistent volumes (5 days ago)
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) -  (6 days ago)
 
 #### 🌱 My latest projects
 
@@ -28,28 +28,28 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.1.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.1.0), today) - Configures opinionated GKE clusters
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-windows-exporter-0.14.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-windows-exporter-0.14.1), today) - Prometheus community Helm charts
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([alloy-operator-0.10.0](https://github.com/grafana/helm-charts/releases/tag/alloy-operator-0.10.0), today) - 
-- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.8.0](https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0), today) - Next Generation Agentic Proxy for AI Agents and MCP servers
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.184.1](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.184.1), 1 day ago) - OpenTelemetry Helm Charts
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.7](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.7), 1 day ago) - Jenkins helm charts
-- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) ([langfuse-2.3.1](https://github.com/langfuse/langfuse-k8s/releases/tag/langfuse-2.3.1), 1 day ago) - Community-maintained Kubernetes config and Helm chart for Langfuse
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.5.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.5.3), 1 day ago) - 
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.9.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.9.0), 1 day ago) - Atlantis Helm Chart
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.9.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.9.2), today) - 
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([pyroscope-2.5.0](https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.0), 1 day ago) - 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.0.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.0.1), 1 day ago) - Prometheus community Helm charts
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-workflows-2.0.20](https://github.com/argoproj/argo-helm/releases/tag/argo-workflows-2.0.20), 1 day ago) - ArgoProj Helm Charts
+- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.8.1](https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1), 1 day ago) - Next Generation Agentic Proxy for AI Agents and MCP servers
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.8](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.8), 1 day ago) - Jenkins helm charts
+- [percona/percona-helm-charts](https://github.com/percona/percona-helm-charts) ([pg-operator-3.1.1](https://github.com/percona/percona-helm-charts/releases/tag/pg-operator-3.1.1), 1 day ago) - Collection of Helm charts for Percona Kubernetes Operators.
+- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) ([1.22.0](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/releases/tag/1.22.0), 1 day ago) - Prometheus ephemeral storage metrics exporter
+- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.1.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.1.0), 1 day ago) - Configures opinionated GKE clusters
 
 #### 🔨 My recent Pull Requests
-- [fix(docker): install the last published UBI nodejs:24 RPMs by URL](https://github.com/placer-labs/langfuse/pull/20) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (today)
-- [chore(worker): log each distinct process warning stack once](https://github.com/placer-labs/langfuse/pull/19) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (today)
-- [fix(worker): backport the ioredis stale socket-timeout fix](https://github.com/placer-labs/langfuse/pull/18) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (today)
-- [fix: adapt fork changes to upstream v4.90 MCP tools module and CI](https://github.com/placer-labs/langfuse/pull/17) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (today)
-- [chore: sync placer/main with upstream v4.90.0](https://github.com/placer-labs/langfuse/pull/16) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (today)
-- [[rollout-operator] Support leader election and multiple replicas](https://github.com/grafana/helm-charts/pull/4253) on [grafana/helm-charts](https://github.com/grafana/helm-charts) (today)
-- [Add an opt-in eck-operator profile for the restricted Pod Security Standard](https://github.com/elastic/cloud-on-k8s/pull/9930) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (today)
-- [feat(atlantis): make the probe paths configurable](https://github.com/runatlantis/helm-charts/pull/628) on [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) (today)
-- [fix(node): tolerate transient stats query failures before evicting a node](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/230) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (today)
-- [fix(chart): drop tpl from containerSecurityContext](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/225) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (1 day ago)
+- [fix(docker): install the last published UBI nodejs:24 RPMs by URL](https://github.com/placer-labs/langfuse/pull/20) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (1 day ago)
+- [chore(worker): log each distinct process warning stack once](https://github.com/placer-labs/langfuse/pull/19) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (1 day ago)
+- [fix(worker): backport the ioredis stale socket-timeout fix](https://github.com/placer-labs/langfuse/pull/18) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (1 day ago)
+- [fix: adapt fork changes to upstream v4.90 MCP tools module and CI](https://github.com/placer-labs/langfuse/pull/17) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (1 day ago)
+- [chore: sync placer/main with upstream v4.90.0](https://github.com/placer-labs/langfuse/pull/16) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (1 day ago)
+- [[rollout-operator] Support leader election and multiple replicas](https://github.com/grafana/helm-charts/pull/4253) on [grafana/helm-charts](https://github.com/grafana/helm-charts) (1 day ago)
+- [Add an opt-in eck-operator profile for the restricted Pod Security Standard](https://github.com/elastic/cloud-on-k8s/pull/9930) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (1 day ago)
+- [feat(atlantis): make the probe paths configurable](https://github.com/runatlantis/helm-charts/pull/628) on [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) (1 day ago)
+- [fix(node): tolerate transient stats query failures before evicting a node](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/230) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (1 day ago)
+- [fix(chart): drop tpl from containerSecurityContext](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics/pull/225) on [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) (2 days ago)
 
 
 
