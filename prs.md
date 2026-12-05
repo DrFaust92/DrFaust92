@@ -7,4 +7,4 @@
 - [[loki] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1059) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
 - [[grafana-mcp] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1058) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
 - [[grafana] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1057) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
-- [fix(docker): install the last published UBI nodejs:24 RPMs by URL](https://github.com/placer-labs/langfuse/pull/20) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (3 days ago)
+- [fix(docker): install the last published UBI nodejs:24 RPMs by URL](https://github.com/placer-labs/langfuse/pull/20) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (4 days ago)

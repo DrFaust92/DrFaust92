@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (today)
-- [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (today)
-- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) - Traefik Proxy Helm Chart (today)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
-- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services (1 day ago)
-- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (1 day ago)
-- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) - Prometheus ephemeral storage metrics exporter (3 days ago)
-- [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) - Blackbox prober exporter (4 days ago)
-- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (4 days ago)
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (4 days ago)
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
+- [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (1 day ago)
+- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) - Traefik Proxy Helm Chart (1 day ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 days ago)
+- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services (2 days ago)
+- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (2 days ago)
+- [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) - Prometheus ephemeral storage metrics exporter (4 days ago)
+- [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) - Blackbox prober exporter (5 days ago)
+- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (5 days ago)
+- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (5 days ago)
 
 #### 🌱 My latest projects
 
@@ -28,16 +28,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.1), today) - Prometheus community Helm charts
-- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.0.1](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.0.1), today) - Traefik Proxy Helm Chart
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.184.3](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.184.3), today) - OpenTelemetry Helm Charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.13.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.13.0), today) - 
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([pyroscope-2.5.1](https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.1), 1 day ago) - 
-- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) ([langfuse-2.3.2](https://github.com/langfuse/langfuse-k8s/releases/tag/langfuse-2.3.2), 1 day ago) - Community-maintained Kubernetes config and Helm chart for Langfuse
-- [akuity/kargo](https://github.com/akuity/kargo) ([v1.9.19](https://github.com/akuity/kargo/releases/tag/v1.9.19), 2 days ago) - Application lifecycle orchestration
-- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ([v2.5.0](https://github.com/grafana/mcp-grafana/releases/tag/v2.5.0), 2 days ago) - MCP server for Grafana
-- [hatchet-dev/hatchet-charts](https://github.com/hatchet-dev/hatchet-charts) ([hatchet-stack-0.23.0](https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.23.0), 2 days ago) - Charts for deploying Hatchet.
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.13.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.13.2), 1 day ago) - 
+- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.1.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.1.0), 1 day ago) - Traefik Proxy Helm Chart
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.1), 1 day ago) - Prometheus community Helm charts
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.184.3](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.184.3), 1 day ago) - OpenTelemetry Helm Charts
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([pyroscope-2.5.1](https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.1), 2 days ago) - 
+- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) ([langfuse-2.3.2](https://github.com/langfuse/langfuse-k8s/releases/tag/langfuse-2.3.2), 2 days ago) - Community-maintained Kubernetes config and Helm chart for Langfuse
+- [akuity/kargo](https://github.com/akuity/kargo) ([v1.9.19](https://github.com/akuity/kargo/releases/tag/v1.9.19), 3 days ago) - Application lifecycle orchestration
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ([v2.5.0](https://github.com/grafana/mcp-grafana/releases/tag/v2.5.0), 3 days ago) - MCP server for Grafana
+- [hatchet-dev/hatchet-charts](https://github.com/hatchet-dev/hatchet-charts) ([hatchet-stack-0.23.0](https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.23.0), 3 days ago) - Charts for deploying Hatchet.
 
 #### 🔨 My recent Pull Requests
 - [feat(provider): fall back to the Sentry CLI login when no token is set](https://github.com/jianyuan/terraform-provider-sentry/pull/1056) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
@@ -49,7 +49,7 @@
 - [[loki] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1059) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
 - [[grafana-mcp] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1058) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
 - [[grafana] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1057) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
-- [fix(docker): install the last published UBI nodejs:24 RPMs by URL](https://github.com/placer-labs/langfuse/pull/20) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (3 days ago)
+- [fix(docker): install the last published UBI nodejs:24 RPMs by URL](https://github.com/placer-labs/langfuse/pull/20) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (4 days ago)
 
 
 
