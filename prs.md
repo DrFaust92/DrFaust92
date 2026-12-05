@@ -1,5 +1,5 @@
-- [feat(provider): fall back to the Sentry CLI login when no token is set](https://github.com/jianyuan/terraform-provider-sentry/pull/1056) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
-- [fix: list langfuse-k8s first in chart sources](https://github.com/langfuse/langfuse-k8s/pull/490) on [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) (2 days ago)
+- [feat(provider): fall back to the Sentry CLI login when no token is set](https://github.com/jianyuan/terraform-provider-sentry/pull/1056) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 day ago)
+- [fix: list langfuse-k8s first in chart sources](https://github.com/langfuse/langfuse-k8s/pull/490) on [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) (3 days ago)
 - [[tempo-vulture] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1063) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
 - [[tempo-distributed] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1062) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
 - [[tempo] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1061) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)

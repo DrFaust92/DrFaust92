@@ -28,6 +28,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) ([v0.30.0](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0), today) - Blackbox prober exporter
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.9](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.9), today) - Jenkins helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.13.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.13.2), 1 day ago) - 
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.1.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.1.0), 1 day ago) - Traefik Proxy Helm Chart
@@ -36,12 +38,10 @@
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([pyroscope-2.5.1](https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.1), 2 days ago) - 
 - [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) ([langfuse-2.3.2](https://github.com/langfuse/langfuse-k8s/releases/tag/langfuse-2.3.2), 2 days ago) - Community-maintained Kubernetes config and Helm chart for Langfuse
 - [akuity/kargo](https://github.com/akuity/kargo) ([v1.9.19](https://github.com/akuity/kargo/releases/tag/v1.9.19), 3 days ago) - Application lifecycle orchestration
-- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ([v2.5.0](https://github.com/grafana/mcp-grafana/releases/tag/v2.5.0), 3 days ago) - MCP server for Grafana
-- [hatchet-dev/hatchet-charts](https://github.com/hatchet-dev/hatchet-charts) ([hatchet-stack-0.23.0](https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.23.0), 3 days ago) - Charts for deploying Hatchet.
 
 #### 🔨 My recent Pull Requests
-- [feat(provider): fall back to the Sentry CLI login when no token is set](https://github.com/jianyuan/terraform-provider-sentry/pull/1056) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
-- [fix: list langfuse-k8s first in chart sources](https://github.com/langfuse/langfuse-k8s/pull/490) on [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) (2 days ago)
+- [feat(provider): fall back to the Sentry CLI login when no token is set](https://github.com/jianyuan/terraform-provider-sentry/pull/1056) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 day ago)
+- [fix: list langfuse-k8s first in chart sources](https://github.com/langfuse/langfuse-k8s/pull/490) on [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) (3 days ago)
 - [[tempo-vulture] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1063) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
 - [[tempo-distributed] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1062) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
 - [[tempo] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1061) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
