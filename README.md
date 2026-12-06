@@ -28,22 +28,22 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.9.0](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.9.0), today) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.14.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.14.2), today) - 
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.22](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.22), today) - 
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.10](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.10), today) - Jenkins helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.14.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.14.1), today) - 
 - [apache/devlake-helm-chart](https://github.com/apache/devlake-helm-chart) ([devlake-1.0.3](https://github.com/apache/devlake-helm-chart/releases/tag/devlake-1.0.3), today) - Apache DevLake Helm Chart
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-blackbox-exporter-12.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-blackbox-exporter-12.1.0), today) - Prometheus community Helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [utkuozdemir/nvidia_gpu_exporter](https://github.com/utkuozdemir/nvidia_gpu_exporter) ([v2.1.0](https://github.com/utkuozdemir/nvidia_gpu_exporter/releases/tag/v2.1.0), 1 day ago) - Nvidia GPU exporter for prometheus using nvidia-smi binary OR using NVML
 - [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) ([v0.30.0](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0), 1 day ago) - Blackbox prober exporter
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.1.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.1.0), 2 days ago) - Traefik Proxy Helm Chart
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.184.3](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.184.3), 2 days ago) - OpenTelemetry Helm Charts
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([pyroscope-2.5.1](https://github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.1), 3 days ago) - 
 
 #### 🔨 My recent Pull Requests
 - [feat(sentry_team): add resource identity and list resource](https://github.com/jianyuan/terraform-provider-sentry/pull/1062) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
 - [feat(sentry_all_teams): new data source](https://github.com/jianyuan/terraform-provider-sentry/pull/1061) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
-- [feat(provider): fall back to the Sentry CLI login when no token is set](https://github.com/jianyuan/terraform-provider-sentry/pull/1056) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 day ago)
-- [fix: list langfuse-k8s first in chart sources](https://github.com/langfuse/langfuse-k8s/pull/490) on [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) (3 days ago)
+- [feat(provider): fall back to the Sentry CLI login when no token is set](https://github.com/jianyuan/terraform-provider-sentry/pull/1056) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (2 days ago)
+- [fix: list langfuse-k8s first in chart sources](https://github.com/langfuse/langfuse-k8s/pull/490) on [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) (4 days ago)
 - [[tempo-vulture] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1063) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
 - [[tempo-distributed] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1062) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
 - [[tempo] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1061) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
