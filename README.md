@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (3 days ago)
-- [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (3 days ago)
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
+- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (1 day ago)
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) - Traefik Proxy Helm Chart (3 days ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (4 days ago)
-- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services (4 days ago)
+- [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (3 days ago)
 - [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (4 days ago)
+- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services (4 days ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (4 days ago)
 - [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) - Prometheus ephemeral storage metrics exporter (6 days ago)
-- [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) - Blackbox prober exporter (1 week ago)
-- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (1 week ago)
 - [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (1 week ago)
+- [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) - Blackbox prober exporter (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -28,28 +28,28 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.15.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.15.0), today) - 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.11](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.11), 1 day ago) - Jenkins helm charts
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.3.1), 1 day ago) - Prometheus community Helm charts
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.14](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.14), today) - Jenkins helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.16.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.16.0), today) - 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-yet-another-cloudwatch-exporter-0.51.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-yet-another-cloudwatch-exporter-0.51.0), today) - Prometheus community Helm charts
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([nominatim-6.8.0](https://github.com/robjuz/helm-charts/releases/tag/nominatim-6.8.0), today) - 
+- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.9.0](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.9.0), 1 day ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.22](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.22), 1 day ago) - 
 - [apache/devlake-helm-chart](https://github.com/apache/devlake-helm-chart) ([devlake-1.0.3](https://github.com/apache/devlake-helm-chart/releases/tag/devlake-1.0.3), 1 day ago) - Apache DevLake Helm Chart
-- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), 1 day ago) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [utkuozdemir/nvidia_gpu_exporter](https://github.com/utkuozdemir/nvidia_gpu_exporter) ([v2.1.0](https://github.com/utkuozdemir/nvidia_gpu_exporter/releases/tag/v2.1.0), 2 days ago) - Nvidia GPU exporter for prometheus using nvidia-smi binary OR using NVML
 - [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) ([v0.30.0](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0), 2 days ago) - Blackbox prober exporter
-- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.1.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.1.0), 3 days ago) - Traefik Proxy Helm Chart
 
 #### 🔨 My recent Pull Requests
-- [feat(sentry_team): add resource identity and list resource](https://github.com/jianyuan/terraform-provider-sentry/pull/1062) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
-- [feat(sentry_all_teams): new data source](https://github.com/jianyuan/terraform-provider-sentry/pull/1061) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
+- [feat(sentry_team): add resource identity and list resource](https://github.com/jianyuan/terraform-provider-sentry/pull/1062) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 day ago)
+- [feat(sentry_all_teams): new data source](https://github.com/jianyuan/terraform-provider-sentry/pull/1061) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 day ago)
 - [feat(provider): fall back to the Sentry CLI login when no token is set](https://github.com/jianyuan/terraform-provider-sentry/pull/1056) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (2 days ago)
 - [fix: list langfuse-k8s first in chart sources](https://github.com/langfuse/langfuse-k8s/pull/490) on [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) (4 days ago)
-- [[tempo-vulture] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1063) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
-- [[tempo-distributed] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1062) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
-- [[tempo] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1061) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
-- [[synthetic-monitoring-agent] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1060) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
-- [[loki] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1059) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
-- [[grafana-mcp] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1058) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
+- [[tempo-vulture] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1063) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
+- [[tempo-distributed] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1062) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
+- [[tempo] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1061) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
+- [[synthetic-monitoring-agent] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1060) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
+- [[loki] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1059) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
+- [[grafana-mcp] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1058) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
 
 
 
