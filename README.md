@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (2 days ago)
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (2 days ago)
-- [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (4 days ago)
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) - Traefik Proxy Helm Chart (4 days ago)
+- [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (4 days ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (5 days ago)
-- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (5 days ago)
 - [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services (5 days ago)
+- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (5 days ago)
 - [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes (6 days ago)
 - [jmcgrath207/k8s-ephemeral-storage-metrics](https://github.com/jmcgrath207/k8s-ephemeral-storage-metrics) - Prometheus ephemeral storage metrics exporter (1 week ago)
-- [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) - Blackbox prober exporter (1 week ago)
+- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -28,28 +28,28 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.18.7](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.18.7), today) - 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.21](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.21), today) - Jenkins helm charts
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.6](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.6), today) - ArgoProj Helm Charts
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-yet-another-cloudwatch-exporter-0.52.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-yet-another-cloudwatch-exporter-0.52.0), today) - Prometheus community Helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.18.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.18.2), today) - 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.14.18](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.14.18), 1 day ago) - Jenkins helm charts
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.131.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.131.0), 1 day ago) - OpenTelemetry Helm Charts
 - [hatchet-dev/hatchet-charts](https://github.com/hatchet-dev/hatchet-charts) ([hatchet-stack-0.24.0](https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.24.0), 1 day ago) - Charts for deploying Hatchet.
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([cloudcost-exporter-1.1.20](https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.20), 1 day ago) - 
 - [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) ([1.4.0-rc1](https://github.com/strimzi/strimzi-kafka-operator/releases/tag/1.4.0-rc1), 1 day ago) - Apache Kafka® running on Kubernetes
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argocd-image-updater-1.5.1](https://github.com/argoproj/argo-helm/releases/tag/argocd-image-updater-1.5.1), 1 day ago) - ArgoProj Helm Charts
 - [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.0](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.0), 1 day ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) ([v3.6.0](https://github.com/elastic/cloud-on-k8s/releases/tag/v3.6.0), 1 day ago) - Elastic Cloud on Kubernetes
 
 #### 🔨 My recent Pull Requests
-- [feat(sentry_team): add resource identity and list resource](https://github.com/jianyuan/terraform-provider-sentry/pull/1062) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 day ago)
-- [feat(sentry_all_teams): new data source](https://github.com/jianyuan/terraform-provider-sentry/pull/1061) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 day ago)
+- [fix: mask hook Secrets in comments, move to Alpine 3.24, bump argo-cd to v3.6.4](https://github.com/placer-labs/kubechecks/pull/45) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [feat(sentry_team): add resource identity and list resource](https://github.com/jianyuan/terraform-provider-sentry/pull/1062) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (2 days ago)
+- [feat(sentry_all_teams): new data source](https://github.com/jianyuan/terraform-provider-sentry/pull/1061) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (2 days ago)
 - [feat(provider): fall back to the Sentry CLI login when no token is set](https://github.com/jianyuan/terraform-provider-sentry/pull/1056) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (3 days ago)
 - [fix: list langfuse-k8s first in chart sources](https://github.com/langfuse/langfuse-k8s/pull/490) on [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) (5 days ago)
-- [[tempo-vulture] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1063) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
-- [[tempo-distributed] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1062) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
-- [[tempo] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1061) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
-- [[synthetic-monitoring-agent] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1060) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
-- [[loki] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1059) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
-- [[grafana-mcp] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1058) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
+- [[tempo-vulture] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1063) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (6 days ago)
+- [[tempo-distributed] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1062) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (6 days ago)
+- [[tempo] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1061) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (6 days ago)
+- [[synthetic-monitoring-agent] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1060) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (6 days ago)
+- [[loki] List the chart repo first in sources](https://github.com/grafana-community/helm-charts/pull/1059) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (6 days ago)
 
 
 
