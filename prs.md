@@ -1,4 +1,4 @@
-- [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (3 days ago)
+- [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (4 days ago)
 - [[tempo-distributed] Raise the gRPC server message sizes to Tempo's 16 MiB default](https://github.com/grafana-community/helm-charts/pull/1094) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
 - [chart(feature): add startup, readiness and liveness probes to the Event Bus, Session Map and Session Queue](https://github.com/SeleniumHQ/docker-selenium/pull/3356) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (4 days ago)
 - [[loki] Compress query-frontend responses again](https://github.com/grafana-community/helm-charts/pull/1093) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
