@@ -28,11 +28,11 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.36.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.36.3), today) - 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.17](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.17), today) - Jenkins helm charts
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.6.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.6.0), today) - Prometheus community Helm charts
 - [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) ([v1.22.0](https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0), today) - Automatically provision and manage TLS certificates in Kubernetes
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.3.1](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.3.1), today) - Traefik Proxy Helm Chart
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.36.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.36.0), today) - 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.15](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.15), today) - Jenkins helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [akuity/kargo](https://github.com/akuity/kargo) ([v2.0.0-alpha.1](https://github.com/akuity/kargo/releases/tag/v2.0.0-alpha.1), 1 day ago) - Application lifecycle orchestration
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.24](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.24), 1 day ago) - 
@@ -40,7 +40,7 @@
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), 1 day ago) - OpenTelemetry Helm Charts
 
 #### 🔨 My recent Pull Requests
-- [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (4 days ago)
+- [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (5 days ago)
 - [[tempo-distributed] Raise the gRPC server message sizes to Tempo's 16 MiB default](https://github.com/grafana-community/helm-charts/pull/1094) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
 - [chart(feature): add startup, readiness and liveness probes to the Event Bus, Session Map and Session Queue](https://github.com/SeleniumHQ/docker-selenium/pull/3356) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (5 days ago)
 - [[loki] Compress query-frontend responses again](https://github.com/grafana-community/helm-charts/pull/1093) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
