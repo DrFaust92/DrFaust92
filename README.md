@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (2 days ago)
-- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale (5 days ago)
-- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (5 days ago)
+- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (3 days ago)
+- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale (6 days ago)
+- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (6 days ago)
 - [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (1 week ago)
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 week ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (1 week ago)
 - [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (1 week ago)
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) - Traefik Proxy Helm Chart (1 week ago)
-- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services (1 week ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 week ago)
+- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services (2 weeks ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -28,16 +28,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.24](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.24), today) - 
-- [hatchet-dev/hatchet-charts](https://github.com/hatchet-dev/hatchet-charts) ([hatchet-stack-0.24.1](https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.24.1), today) - Charts for deploying Hatchet.
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.4.0), today) - Prometheus community Helm charts
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), today) - OpenTelemetry Helm Charts
-- [percona/percona-helm-charts](https://github.com/percona/percona-helm-charts) ([pmm-ha-dependencies-1.3.1](https://github.com/percona/percona-helm-charts/releases/tag/pmm-ha-dependencies-1.3.1), today) - Collection of Helm charts for Percona Kubernetes Operators.
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.35.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.35.1), today) - 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.12](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.12), today) - Jenkins helm charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.5.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.5.0), today) - Prometheus community Helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-events-2.4.30](https://github.com/argoproj/argo-helm/releases/tag/argo-events-2.4.30), 1 day ago) - ArgoProj Helm Charts
-- [akuity/kargo](https://github.com/akuity/kargo) ([v1.12.9](https://github.com/akuity/kargo/releases/tag/v1.12.9), 1 day ago) - Application lifecycle orchestration
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.13](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.13), today) - Jenkins helm charts
+- [akuity/kargo](https://github.com/akuity/kargo) ([v2.0.0-alpha.1](https://github.com/akuity/kargo/releases/tag/v2.0.0-alpha.1), 1 day ago) - Application lifecycle orchestration
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.24](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.24), 1 day ago) - 
+- [hatchet-dev/hatchet-charts](https://github.com/hatchet-dev/hatchet-charts) ([hatchet-stack-0.24.1](https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.24.1), 1 day ago) - Charts for deploying Hatchet.
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-operator-0.132.0](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-operator-0.132.0), 1 day ago) - OpenTelemetry Helm Charts
+- [percona/percona-helm-charts](https://github.com/percona/percona-helm-charts) ([pmm-ha-dependencies-1.3.1](https://github.com/percona/percona-helm-charts/releases/tag/pmm-ha-dependencies-1.3.1), 1 day ago) - Collection of Helm charts for Percona Kubernetes Operators.
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.35.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.35.1), 1 day ago) - 
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-events-2.4.30](https://github.com/argoproj/argo-helm/releases/tag/argo-events-2.4.30), 2 days ago) - ArgoProj Helm Charts
 
 #### 🔨 My recent Pull Requests
 - [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (4 days ago)
