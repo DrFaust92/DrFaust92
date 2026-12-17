@@ -5,6 +5,6 @@
 - [chart(fix): roll out components with more than one replica instead of recreating them](https://github.com/SeleniumHQ/docker-selenium/pull/3353) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (4 days ago)
 - [fix: adapt fork changes to upstream v4.98 auth, MCP and CI](https://github.com/placer-labs/langfuse/pull/22) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (4 days ago)
 - [chore: sync placer/main with upstream v4.98.0](https://github.com/placer-labs/langfuse/pull/21) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (4 days ago)
-- [feat(sentry_all_team_members): new data source](https://github.com/jianyuan/terraform-provider-sentry/pull/1066) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (6 days ago)
+- [feat(sentry_all_team_members): new data source](https://github.com/jianyuan/terraform-provider-sentry/pull/1066) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 week ago)
 - [feat(Google Vertex Chat Model Node): Add Application Default Credentials authentication](https://github.com/n8n-io/n8n/pull/46802) on [n8n-io/n8n](https://github.com/n8n-io/n8n) (1 week ago)
 - [fix: mask hook Secrets in comments, move to Alpine 3.24, bump argo-cd to v3.6.4](https://github.com/placer-labs/kubechecks/pull/45) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 week ago)
