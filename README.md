@@ -28,25 +28,25 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([alertmanager-snmp-notifier-2.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/alertmanager-snmp-notifier-2.3.1), today) - Prometheus community Helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.37.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.37.3), today) - 
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ([v2.10.0](https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0), today) - MCP server for Grafana
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.38.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.38.1), today) - 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.8.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.8.1), today) - Prometheus community Helm charts
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.25](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.25), today) - 
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), today) - Configures opinionated GKE clusters
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.18](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.18), today) - Jenkins helm charts
 - [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) ([v1.22.0](https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0), 1 day ago) - Automatically provision and manage TLS certificates in Kubernetes
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.3.1](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.3.1), 1 day ago) - Traefik Proxy Helm Chart
 - [akuity/kargo](https://github.com/akuity/kargo) ([v2.0.0-alpha.1](https://github.com/akuity/kargo/releases/tag/v2.0.0-alpha.1), 2 days ago) - Application lifecycle orchestration
-- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.24](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.24), 2 days ago) - 
-- [hatchet-dev/hatchet-charts](https://github.com/hatchet-dev/hatchet-charts) ([hatchet-stack-0.24.1](https://github.com/hatchet-dev/hatchet-charts/releases/tag/hatchet-stack-0.24.1), 2 days ago) - Charts for deploying Hatchet.
 
 #### 🔨 My recent Pull Requests
 - [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (5 days ago)
 - [[tempo-distributed] Raise the gRPC server message sizes to Tempo's 16 MiB default](https://github.com/grafana-community/helm-charts/pull/1094) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
-- [chart(feature): add startup, readiness and liveness probes to the Event Bus, Session Map and Session Queue](https://github.com/SeleniumHQ/docker-selenium/pull/3356) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (5 days ago)
-- [[loki] Compress query-frontend responses again](https://github.com/grafana-community/helm-charts/pull/1093) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
-- [chart(fix): roll out components with more than one replica instead of recreating them](https://github.com/SeleniumHQ/docker-selenium/pull/3353) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (5 days ago)
-- [fix: adapt fork changes to upstream v4.98 auth, MCP and CI](https://github.com/placer-labs/langfuse/pull/22) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (5 days ago)
-- [chore: sync placer/main with upstream v4.98.0](https://github.com/placer-labs/langfuse/pull/21) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (5 days ago)
+- [chart(feature): add startup, readiness and liveness probes to the Event Bus, Session Map and Session Queue](https://github.com/SeleniumHQ/docker-selenium/pull/3356) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (6 days ago)
+- [[loki] Compress query-frontend responses again](https://github.com/grafana-community/helm-charts/pull/1093) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (6 days ago)
+- [chart(fix): roll out components with more than one replica instead of recreating them](https://github.com/SeleniumHQ/docker-selenium/pull/3353) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (6 days ago)
+- [fix: adapt fork changes to upstream v4.98 auth, MCP and CI](https://github.com/placer-labs/langfuse/pull/22) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (6 days ago)
+- [chore: sync placer/main with upstream v4.98.0](https://github.com/placer-labs/langfuse/pull/21) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (6 days ago)
 - [feat(sentry_all_team_members): new data source](https://github.com/jianyuan/terraform-provider-sentry/pull/1066) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 week ago)
 - [feat(Google Vertex Chat Model Node): Add Application Default Credentials authentication](https://github.com/n8n-io/n8n/pull/46802) on [n8n-io/n8n](https://github.com/n8n-io/n8n) (1 week ago)
 - [fix: mask hook Secrets in comments, move to Alpine 3.24, bump argo-cd to v3.6.4](https://github.com/placer-labs/kubechecks/pull/45) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 week ago)
