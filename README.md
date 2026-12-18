@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (today)
 - [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (4 days ago)
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale (1 week ago)
 - [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (1 week ago)
 - [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (1 week ago)
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 week ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (1 week ago)
-- [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (2 weeks ago)
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) - Traefik Proxy Helm Chart (2 weeks ago)
+- [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (2 weeks ago)
 - [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services (2 weeks ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -28,8 +28,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.38.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.38.2), today) - 
+- [akuity/kargo](https://github.com/akuity/kargo) ([v1.9.21](https://github.com/akuity/kargo/releases/tag/v1.9.21), today) - Application lifecycle orchestration
 - [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ([v2.10.0](https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0), today) - MCP server for Grafana
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.38.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.38.1), today) - 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.8.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.8.1), today) - Prometheus community Helm charts
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.25](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.25), today) - 
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), today) - Configures opinionated GKE clusters
@@ -37,19 +38,18 @@
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.18](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.18), today) - Jenkins helm charts
 - [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) ([v1.22.0](https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0), 1 day ago) - Automatically provision and manage TLS certificates in Kubernetes
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.3.1](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.3.1), 1 day ago) - Traefik Proxy Helm Chart
-- [akuity/kargo](https://github.com/akuity/kargo) ([v2.0.0-alpha.1](https://github.com/akuity/kargo/releases/tag/v2.0.0-alpha.1), 2 days ago) - Application lifecycle orchestration
 
 #### 🔨 My recent Pull Requests
-- [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (5 days ago)
-- [[tempo-distributed] Raise the gRPC server message sizes to Tempo's 16 MiB default](https://github.com/grafana-community/helm-charts/pull/1094) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
+- [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (today)
+- [chore(renovate): don't pin digests in chart values](https://github.com/DrFaust92/airflow-k8s-operator/pull/116) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [[kube-prometheus-stack] Update the promqlOptions values for operator v0.96.0](https://github.com/prometheus-community/helm-charts/pull/7756) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
+- [[tempo-distributed] Drop duplicate SASL SCRAM-SHA-512 ingest test](https://github.com/grafana-community/helm-charts/pull/1119) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (today)
+- [[loki] Drop ingester replica tests duplicated in zone_test](https://github.com/grafana-community/helm-charts/pull/1118) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (today)
+- [[loki] Remove leftover CiliumNetworkPolicy template](https://github.com/grafana-community/helm-charts/pull/1117) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (today)
+- [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (6 days ago)
+- [[tempo-distributed] Raise the gRPC server message sizes to Tempo's 16 MiB default](https://github.com/grafana-community/helm-charts/pull/1094) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (6 days ago)
 - [chart(feature): add startup, readiness and liveness probes to the Event Bus, Session Map and Session Queue](https://github.com/SeleniumHQ/docker-selenium/pull/3356) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (6 days ago)
 - [[loki] Compress query-frontend responses again](https://github.com/grafana-community/helm-charts/pull/1093) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (6 days ago)
-- [chart(fix): roll out components with more than one replica instead of recreating them](https://github.com/SeleniumHQ/docker-selenium/pull/3353) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (6 days ago)
-- [fix: adapt fork changes to upstream v4.98 auth, MCP and CI](https://github.com/placer-labs/langfuse/pull/22) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (6 days ago)
-- [chore: sync placer/main with upstream v4.98.0](https://github.com/placer-labs/langfuse/pull/21) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (6 days ago)
-- [feat(sentry_all_team_members): new data source](https://github.com/jianyuan/terraform-provider-sentry/pull/1066) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 week ago)
-- [feat(Google Vertex Chat Model Node): Add Application Default Credentials authentication](https://github.com/n8n-io/n8n/pull/46802) on [n8n-io/n8n](https://github.com/n8n-io/n8n) (1 week ago)
-- [fix: mask hook Secrets in comments, move to Alpine 3.24, bump argo-cd to v3.6.4](https://github.com/placer-labs/kubechecks/pull/45) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 week ago)
 
 
 
