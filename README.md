@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (today)
-- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (4 days ago)
+- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (1 day ago)
+- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (5 days ago)
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale (1 week ago)
 - [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (1 week ago)
 - [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (1 week ago)
@@ -28,16 +28,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.8.2](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.8.2), today) - Prometheus community Helm charts
-- [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) ([v1.0.2](https://github.com/DrFaust92/terraform-provider-mapbox/releases/tag/v1.0.2), today) - 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.38.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.38.2), today) - 
-- [akuity/kargo](https://github.com/akuity/kargo) ([v1.9.21](https://github.com/akuity/kargo/releases/tag/v1.9.21), today) - Application lifecycle orchestration
-- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ([v2.10.0](https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0), today) - MCP server for Grafana
-- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.25](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.25), today) - 
-- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), today) - Configures opinionated GKE clusters
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-operator-admission-webhook-0.50.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-operator-admission-webhook-0.50.1), today) - Prometheus community Helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.38.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.38.3), today) - 
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.18](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.18), today) - Jenkins helm charts
-- [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) ([v1.22.0](https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0), 1 day ago) - Automatically provision and manage TLS certificates in Kubernetes
+- [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) ([v1.0.2](https://github.com/DrFaust92/terraform-provider-mapbox/releases/tag/v1.0.2), 1 day ago) - 
+- [akuity/kargo](https://github.com/akuity/kargo) ([v1.9.21](https://github.com/akuity/kargo/releases/tag/v1.9.21), 1 day ago) - Application lifecycle orchestration
+- [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ([v2.10.0](https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0), 1 day ago) - MCP server for Grafana
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.25](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.25), 1 day ago) - 
+- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), 1 day ago) - Configures opinionated GKE clusters
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.18](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.18), 1 day ago) - Jenkins helm charts
+- [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) ([v1.22.0](https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0), 2 days ago) - Automatically provision and manage TLS certificates in Kubernetes
 
 #### 🔨 My recent Pull Requests
 - [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (today)
