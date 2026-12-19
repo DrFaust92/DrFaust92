@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (today)
 - [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (1 day ago)
 - [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (5 days ago)
-- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale (1 week ago)
 - [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (1 week ago)
+- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale (1 week ago)
 - [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (1 week ago)
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 week ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (1 week ago)
-- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) - Traefik Proxy Helm Chart (2 weeks ago)
 - [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (2 weeks ago)
-- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services (2 weeks ago)
+- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) - Traefik Proxy Helm Chart (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -28,8 +28,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.19](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.19), today) - Jenkins helm charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1), today) - Prometheus community Helm charts
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.38.9](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.38.9), today) - 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.0), today) - Prometheus community Helm charts
 - [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.50.0](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0), today) - SRE Agent - CNCF Sandbox Project
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0-alpha.1](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0-alpha.1), today) - Next Generation Agentic Proxy for AI Agents and MCP servers
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
@@ -37,7 +38,6 @@
 - [akuity/kargo](https://github.com/akuity/kargo) ([v1.9.21](https://github.com/akuity/kargo/releases/tag/v1.9.21), 1 day ago) - Application lifecycle orchestration
 - [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) ([v2.10.0](https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0), 1 day ago) - MCP server for Grafana
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.25](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.25), 1 day ago) - 
-- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ([v47.2.0](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/releases/tag/v47.2.0), 1 day ago) - Configures opinionated GKE clusters
 
 #### 🔨 My recent Pull Requests
 - [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (1 day ago)
