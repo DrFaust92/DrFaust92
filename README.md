@@ -40,12 +40,12 @@
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.25](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.25), 2 days ago) - 
 
 #### 🔨 My recent Pull Requests
-- [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (1 day ago)
-- [chore(renovate): don't pin digests in chart values](https://github.com/DrFaust92/airflow-k8s-operator/pull/116) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (1 day ago)
-- [[kube-prometheus-stack] Update the promqlOptions values for operator v0.96.0](https://github.com/prometheus-community/helm-charts/pull/7756) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
-- [[tempo-distributed] Drop duplicate SASL SCRAM-SHA-512 ingest test](https://github.com/grafana-community/helm-charts/pull/1119) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 day ago)
-- [[loki] Drop ingester replica tests duplicated in zone_test](https://github.com/grafana-community/helm-charts/pull/1118) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 day ago)
-- [[loki] Remove leftover CiliumNetworkPolicy template](https://github.com/grafana-community/helm-charts/pull/1117) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 day ago)
+- [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (2 days ago)
+- [chore(renovate): don't pin digests in chart values](https://github.com/DrFaust92/airflow-k8s-operator/pull/116) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (2 days ago)
+- [[kube-prometheus-stack] Update the promqlOptions values for operator v0.96.0](https://github.com/prometheus-community/helm-charts/pull/7756) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (2 days ago)
+- [[tempo-distributed] Drop duplicate SASL SCRAM-SHA-512 ingest test](https://github.com/grafana-community/helm-charts/pull/1119) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
+- [[loki] Drop ingester replica tests duplicated in zone_test](https://github.com/grafana-community/helm-charts/pull/1118) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
+- [[loki] Remove leftover CiliumNetworkPolicy template](https://github.com/grafana-community/helm-charts/pull/1117) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
 - [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (1 week ago)
 - [[tempo-distributed] Raise the gRPC server message sizes to Tempo's 16 MiB default](https://github.com/grafana-community/helm-charts/pull/1094) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 week ago)
 - [chart(feature): add startup, readiness and liveness probes to the Event Bus, Session Map and Session Queue](https://github.com/SeleniumHQ/docker-selenium/pull/3356) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (1 week ago)
