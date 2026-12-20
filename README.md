@@ -28,9 +28,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.20](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.20), today) - Jenkins helm charts
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.39.5](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.39.5), today) - 
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.19](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.19), 1 day ago) - Jenkins helm charts
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1), 1 day ago) - Prometheus community Helm charts
 - [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.50.0](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0), 1 day ago) - SRE Agent - CNCF Sandbox Project
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0-alpha.1](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0-alpha.1), 1 day ago) - Next Generation Agentic Proxy for AI Agents and MCP servers
