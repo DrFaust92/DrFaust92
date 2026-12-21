@@ -2,6 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) - Terraform provider for Keycloak  (today)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 days ago)
 - [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (3 days ago)
 - [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (1 week ago)
@@ -11,7 +12,6 @@
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (2 weeks ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (2 weeks ago)
 - [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (2 weeks ago)
-- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) - Traefik Proxy Helm Chart (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -28,9 +28,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.42.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.42.0), today) - 
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argocd-image-updater-1.5.4](https://github.com/argoproj/argo-helm/releases/tag/argocd-image-updater-1.5.4), today) - ArgoProj Helm Charts
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.2), today) - Prometheus community Helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.40.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.40.3), today) - 
 - [keycloak/keycloak](https://github.com/keycloak/keycloak) ([26.8.4](https://github.com/keycloak/keycloak/releases/tag/26.8.4), today) - Open Source Identity and Access Management For Modern Applications and Services
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.26](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.26), today) - 
 - [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2626.v22e895f2c95f](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2626.v22e895f2c95f), 1 day ago) - Jenkins plug-in that mines and analyzes data from a Git repository
@@ -40,16 +40,16 @@
 - [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.50.0](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0), 2 days ago) - SRE Agent - CNCF Sandbox Project
 
 #### 🔨 My recent Pull Requests
-- [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (2 days ago)
-- [chore(renovate): don't pin digests in chart values](https://github.com/DrFaust92/airflow-k8s-operator/pull/116) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (2 days ago)
-- [[kube-prometheus-stack] Update the promqlOptions values for operator v0.96.0](https://github.com/prometheus-community/helm-charts/pull/7756) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (2 days ago)
-- [[tempo-distributed] Drop duplicate SASL SCRAM-SHA-512 ingest test](https://github.com/grafana-community/helm-charts/pull/1119) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
-- [[loki] Drop ingester replica tests duplicated in zone_test](https://github.com/grafana-community/helm-charts/pull/1118) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
-- [[loki] Remove leftover CiliumNetworkPolicy template](https://github.com/grafana-community/helm-charts/pull/1117) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 days ago)
+- [Default the Keycloak container to Pod Security "restricted" settings](https://github.com/keycloak/keycloak/pull/56496) on [keycloak/keycloak](https://github.com/keycloak/keycloak) (today)
+- [Run the operator and Keycloak pods with Pod Security "restricted" settings](https://github.com/keycloak/keycloak/pull/56495) on [keycloak/keycloak](https://github.com/keycloak/keycloak) (today)
+- [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (3 days ago)
+- [chore(renovate): don't pin digests in chart values](https://github.com/DrFaust92/airflow-k8s-operator/pull/116) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (3 days ago)
+- [[kube-prometheus-stack] Update the promqlOptions values for operator v0.96.0](https://github.com/prometheus-community/helm-charts/pull/7756) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (3 days ago)
+- [[tempo-distributed] Drop duplicate SASL SCRAM-SHA-512 ingest test](https://github.com/grafana-community/helm-charts/pull/1119) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
+- [[loki] Drop ingester replica tests duplicated in zone_test](https://github.com/grafana-community/helm-charts/pull/1118) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
+- [[loki] Remove leftover CiliumNetworkPolicy template](https://github.com/grafana-community/helm-charts/pull/1117) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
 - [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (1 week ago)
 - [[tempo-distributed] Raise the gRPC server message sizes to Tempo's 16 MiB default](https://github.com/grafana-community/helm-charts/pull/1094) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 week ago)
-- [chart(feature): add startup, readiness and liveness probes to the Event Bus, Session Map and Session Queue](https://github.com/SeleniumHQ/docker-selenium/pull/3356) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (1 week ago)
-- [[loki] Compress query-frontend responses again](https://github.com/grafana-community/helm-charts/pull/1093) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 week ago)
 
 
 
