@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) - Terraform provider for Keycloak  (today)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 days ago)
-- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (3 days ago)
+- [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) - Terraform provider for Keycloak  (1 day ago)
+- [apache/airflow](https://github.com/apache/airflow) - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows (1 day ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (3 days ago)
+- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (4 days ago)
 - [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (1 week ago)
-- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (1 week ago)
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale (1 week ago)
-- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (1 week ago)
+- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (1 week ago)
+- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) - Community-maintained Kubernetes config and Helm chart for Langfuse (2 weeks ago)
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (2 weeks ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (2 weeks ago)
-- [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm) - A helm chart to ease deployment of the LaunchDarkly Relay Proxy (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -28,16 +28,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.42.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.42.0), today) - 
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argocd-image-updater-1.5.4](https://github.com/argoproj/argo-helm/releases/tag/argocd-image-updater-1.5.4), today) - ArgoProj Helm Charts
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.2), today) - Prometheus community Helm charts
-- [keycloak/keycloak](https://github.com/keycloak/keycloak) ([26.8.4](https://github.com/keycloak/keycloak/releases/tag/26.8.4), today) - Open Source Identity and Access Management For Modern Applications and Services
-- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.26](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.26), today) - 
-- [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2626.v22e895f2c95f](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2626.v22e895f2c95f), 1 day ago) - Jenkins plug-in that mines and analyzes data from a Git repository
-- [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.57.0](https://github.com/robusta-dev/robusta/releases/tag/0.57.0), 1 day ago) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.20](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.20), 1 day ago) - Jenkins helm charts
-- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), 1 day ago) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.50.0](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0), 2 days ago) - SRE Agent - CNCF Sandbox Project
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.42.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.42.2), today) - 
+- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argocd-image-updater-1.5.4](https://github.com/argoproj/argo-helm/releases/tag/argocd-image-updater-1.5.4), 1 day ago) - ArgoProj Helm Charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.2), 1 day ago) - Prometheus community Helm charts
+- [keycloak/keycloak](https://github.com/keycloak/keycloak) ([26.8.4](https://github.com/keycloak/keycloak/releases/tag/26.8.4), 1 day ago) - Open Source Identity and Access Management For Modern Applications and Services
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.26](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.26), 1 day ago) - 
+- [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2626.v22e895f2c95f](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2626.v22e895f2c95f), 2 days ago) - Jenkins plug-in that mines and analyzes data from a Git repository
+- [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.57.0](https://github.com/robusta-dev/robusta/releases/tag/0.57.0), 2 days ago) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.20](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.20), 2 days ago) - Jenkins helm charts
+- [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.50.0](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0), 3 days ago) - SRE Agent - CNCF Sandbox Project
 
 #### 🔨 My recent Pull Requests
 - [Default the Keycloak container to Pod Security "restricted" settings](https://github.com/keycloak/keycloak/pull/56496) on [keycloak/keycloak](https://github.com/keycloak/keycloak) (today)
