@@ -28,28 +28,28 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.43.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.43.2), today) - 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-ipmi-exporter-0.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-ipmi-exporter-0.9.1), today) - Prometheus community Helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.44.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.44.3), today) - 
+- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.11.0](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.11.0), today) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
+- [percona/percona-helm-charts](https://github.com/percona/percona-helm-charts) ([pg-operator-3.1.2](https://github.com/percona/percona-helm-charts/releases/tag/pg-operator-3.1.2), today) - Collection of Helm charts for Percona Kubernetes Operators.
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.13](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.13), today) - ArgoProj Helm Charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.3](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.3), today) - Prometheus community Helm charts
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.21](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.21), today) - Jenkins helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argocd-image-updater-1.5.4](https://github.com/argoproj/argo-helm/releases/tag/argocd-image-updater-1.5.4), 1 day ago) - ArgoProj Helm Charts
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.26](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.26), 1 day ago) - 
 - [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2626.v22e895f2c95f](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2626.v22e895f2c95f), 2 days ago) - Jenkins plug-in that mines and analyzes data from a Git repository
 - [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.57.0](https://github.com/robusta-dev/robusta/releases/tag/0.57.0), 2 days ago) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.20](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.20), 2 days ago) - Jenkins helm charts
-- [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.50.0](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0), 3 days ago) - SRE Agent - CNCF Sandbox Project
-- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0-alpha.1](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0-alpha.1), 3 days ago) - Next Generation Agentic Proxy for AI Agents and MCP servers
 
 #### 🔨 My recent Pull Requests
-- [Default the Keycloak container to Pod Security "restricted" settings](https://github.com/keycloak/keycloak/pull/56496) on [keycloak/keycloak](https://github.com/keycloak/keycloak) (today)
-- [Run the operator and Keycloak pods with Pod Security "restricted" settings](https://github.com/keycloak/keycloak/pull/56495) on [keycloak/keycloak](https://github.com/keycloak/keycloak) (today)
-- [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (3 days ago)
-- [chore(renovate): don't pin digests in chart values](https://github.com/DrFaust92/airflow-k8s-operator/pull/116) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (3 days ago)
-- [[kube-prometheus-stack] Update the promqlOptions values for operator v0.96.0](https://github.com/prometheus-community/helm-charts/pull/7756) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (3 days ago)
-- [[tempo-distributed] Drop duplicate SASL SCRAM-SHA-512 ingest test](https://github.com/grafana-community/helm-charts/pull/1119) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
-- [[loki] Drop ingester replica tests duplicated in zone_test](https://github.com/grafana-community/helm-charts/pull/1118) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
-- [[loki] Remove leftover CiliumNetworkPolicy template](https://github.com/grafana-community/helm-charts/pull/1117) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (3 days ago)
+- [Add Google Cloud SQL IAM authentication to PostgresHook](https://github.com/apache/airflow/pull/79617) on [apache/airflow](https://github.com/apache/airflow) (today)
+- [Default the Keycloak container to Pod Security "restricted" settings](https://github.com/keycloak/keycloak/pull/56496) on [keycloak/keycloak](https://github.com/keycloak/keycloak) (1 day ago)
+- [Run the operator and Keycloak pods with Pod Security "restricted" settings](https://github.com/keycloak/keycloak/pull/56495) on [keycloak/keycloak](https://github.com/keycloak/keycloak) (1 day ago)
+- [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (4 days ago)
+- [chore(renovate): don't pin digests in chart values](https://github.com/DrFaust92/airflow-k8s-operator/pull/116) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (4 days ago)
+- [[kube-prometheus-stack] Update the promqlOptions values for operator v0.96.0](https://github.com/prometheus-community/helm-charts/pull/7756) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (4 days ago)
+- [[tempo-distributed] Drop duplicate SASL SCRAM-SHA-512 ingest test](https://github.com/grafana-community/helm-charts/pull/1119) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
+- [[loki] Drop ingester replica tests duplicated in zone_test](https://github.com/grafana-community/helm-charts/pull/1118) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
+- [[loki] Remove leftover CiliumNetworkPolicy template](https://github.com/grafana-community/helm-charts/pull/1117) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
 - [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (1 week ago)
-- [[tempo-distributed] Raise the gRPC server message sizes to Tempo's 16 MiB default](https://github.com/grafana-community/helm-charts/pull/1094) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (1 week ago)
 
 
 
@@ -67,7 +67,7 @@
 - [streamlit/streamlit](https://github.com/streamlit/streamlit) - Streamlit — The agent-native framework for data apps and dashboards. (1 year ago)
 - [jonasasx/terraform-registry-mirror](https://github.com/jonasasx/terraform-registry-mirror) -  (1 year ago)
 - [open-webui/helm-charts](https://github.com/open-webui/helm-charts) -  (1 year ago)
-- [reconmap/reconmap](https://github.com/reconmap/reconmap) - Reconmap is a collaboration-first security operations platform for infosec teams and MSSPs, enabling end‑to‑end engagement management, from reconnaissance through execution and reporting. With built-in command automation, output parsing, and AI‑assisted summaries, it delivers faster, more structured, and high‑quality security assessments. (2 years ago)
+- [reconmap/reconmap](https://github.com/reconmap/reconmap) - Open-source security testing platform for small and medium teams. Scope the engagement, assign the work, scan web apps, code and dependencies, and generate the report. Automation and AI handle the repetitive parts, on your own infrastructure if you want. (2 years ago)
 - [prequel-dev/cre](https://github.com/prequel-dev/cre) - Common Reliability Enumerations (CREs) developed by the community 📖 (2 years ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
