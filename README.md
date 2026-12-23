@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (today)
 - [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) - Terraform provider for Keycloak  (2 days ago)
 - [apache/airflow](https://github.com/apache/airflow) - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows (2 days ago)
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (2 days ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (4 days ago)
 - [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (5 days ago)
 - [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (1 week ago)
@@ -28,28 +28,28 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) ([v0.20.1](https://github.com/jianyuan/terraform-provider-sentry/releases/tag/v0.20.1), today) - Terraform provider for Sentry
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.44.9](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.44.9), today) - 
+- [percona/percona-helm-charts](https://github.com/percona/percona-helm-charts) ([ps-operator-1.3.1](https://github.com/percona/percona-helm-charts/releases/tag/ps-operator-1.3.1), today) - Collection of Helm charts for Percona Kubernetes Operators.
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.23](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.23), today) - Jenkins helm charts
 - [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) ([v5.12.0](https://github.com/keycloak/terraform-provider-keycloak/releases/tag/v5.12.0), today) - Terraform provider for Keycloak 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.44.6](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.44.6), today) - 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.4](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.4), today) - Prometheus community Helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.11.0](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.11.0), 1 day ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
-- [percona/percona-helm-charts](https://github.com/percona/percona-helm-charts) ([pg-operator-3.1.2](https://github.com/percona/percona-helm-charts/releases/tag/pg-operator-3.1.2), 1 day ago) - Collection of Helm charts for Percona Kubernetes Operators.
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.13](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.13), 1 day ago) - ArgoProj Helm Charts
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.26](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.26), 2 days ago) - 
-- [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2626.v22e895f2c95f](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2626.v22e895f2c95f), 3 days ago) - Jenkins plug-in that mines and analyzes data from a Git repository
 
 #### 🔨 My recent Pull Requests
-- [Add Google Cloud SQL IAM authentication to PostgresHook](https://github.com/apache/airflow/pull/79617) on [apache/airflow](https://github.com/apache/airflow) (today)
+- [fix(rbac): drop unused ingress, ingressclass and namespace grants](https://github.com/traefik/traefik-helm-chart/pull/2189) on [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) (today)
+- [feat: run the web, worker and gateway containers with restricted security defaults](https://github.com/langfuse/langfuse-k8s/pull/503) on [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) (today)
+- [Add Google Cloud SQL IAM authentication to PostgresHook](https://github.com/apache/airflow/pull/79617) on [apache/airflow](https://github.com/apache/airflow) (1 day ago)
 - [Default the Keycloak container to Pod Security "restricted" settings](https://github.com/keycloak/keycloak/pull/56496) on [keycloak/keycloak](https://github.com/keycloak/keycloak) (1 day ago)
 - [Run the operator and Keycloak pods with Pod Security "restricted" settings](https://github.com/keycloak/keycloak/pull/56495) on [keycloak/keycloak](https://github.com/keycloak/keycloak) (1 day ago)
-- [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (4 days ago)
-- [chore(renovate): don't pin digests in chart values](https://github.com/DrFaust92/airflow-k8s-operator/pull/116) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (4 days ago)
-- [[kube-prometheus-stack] Update the promqlOptions values for operator v0.96.0](https://github.com/prometheus-community/helm-charts/pull/7756) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (4 days ago)
-- [[tempo-distributed] Drop duplicate SASL SCRAM-SHA-512 ingest test](https://github.com/grafana-community/helm-charts/pull/1119) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
-- [[loki] Drop ingester replica tests duplicated in zone_test](https://github.com/grafana-community/helm-charts/pull/1118) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
-- [[loki] Remove leftover CiliumNetworkPolicy template](https://github.com/grafana-community/helm-charts/pull/1117) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (4 days ago)
-- [fix(docker): send the stop signal to Java in Grid component images](https://github.com/SeleniumHQ/docker-selenium/pull/3362) on [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) (1 week ago)
+- [Remove RBAC rules the operator doesn't use from the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/9987) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (5 days ago)
+- [chore(renovate): don't pin digests in chart values](https://github.com/DrFaust92/airflow-k8s-operator/pull/116) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (5 days ago)
+- [[kube-prometheus-stack] Update the promqlOptions values for operator v0.96.0](https://github.com/prometheus-community/helm-charts/pull/7756) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (5 days ago)
+- [[tempo-distributed] Drop duplicate SASL SCRAM-SHA-512 ingest test](https://github.com/grafana-community/helm-charts/pull/1119) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
+- [[loki] Drop ingester replica tests duplicated in zone_test](https://github.com/grafana-community/helm-charts/pull/1118) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (5 days ago)
 
 
 
