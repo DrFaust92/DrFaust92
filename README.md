@@ -28,16 +28,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.23](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.23), today) - Jenkins helm charts
+- [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) ([v5.12.0](https://github.com/keycloak/terraform-provider-keycloak/releases/tag/v5.12.0), today) - Terraform provider for Keycloak 
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.44.6](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.44.6), today) - 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.4](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.4), today) - Prometheus community Helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.44.4](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.44.4), today) - 
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.11.0](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.11.0), 1 day ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
 - [percona/percona-helm-charts](https://github.com/percona/percona-helm-charts) ([pg-operator-3.1.2](https://github.com/percona/percona-helm-charts/releases/tag/pg-operator-3.1.2), 1 day ago) - Collection of Helm charts for Percona Kubernetes Operators.
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.13](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.13), 1 day ago) - ArgoProj Helm Charts
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.21](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.21), 1 day ago) - Jenkins helm charts
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.26](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.26), 2 days ago) - 
 - [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2626.v22e895f2c95f](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2626.v22e895f2c95f), 3 days ago) - Jenkins plug-in that mines and analyzes data from a Git repository
-- [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.57.0](https://github.com/robusta-dev/robusta/releases/tag/0.57.0), 3 days ago) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
 
 #### 🔨 My recent Pull Requests
 - [Add Google Cloud SQL IAM authentication to PostgresHook](https://github.com/apache/airflow/pull/79617) on [apache/airflow](https://github.com/apache/airflow) (today)
