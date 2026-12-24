@@ -28,7 +28,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.45.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.45.3), today) - 
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.46.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.46.0), today) - 
+- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.4.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.4.0), today) - Traefik Proxy Helm Chart
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.14](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.14), today) - ArgoProj Helm Charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.25](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.25), today) - Jenkins helm charts
@@ -37,9 +38,11 @@
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([helm-loki-7.8.0](https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.8.0), 1 day ago) - 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.5](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.5), 1 day ago) - Prometheus community Helm charts
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) ([v0.20.1](https://github.com/jianyuan/terraform-provider-sentry/releases/tag/v0.20.1), 1 day ago) - Terraform provider for Sentry
-- [percona/percona-helm-charts](https://github.com/percona/percona-helm-charts) ([ps-operator-1.3.1](https://github.com/percona/percona-helm-charts/releases/tag/ps-operator-1.3.1), 1 day ago) - Collection of Helm charts for Percona Kubernetes Operators.
 
 #### 🔨 My recent Pull Requests
+- [fix(queue): report a check as queued while it waits (adapted from upstream #576)](https://github.com/placer-labs/kubechecks/pull/81) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [fix(events,queue): settle cancelled and timed-out checks, and never let a late event cost the head its check](https://github.com/placer-labs/kubechecks/pull/80) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [refactor: replace github.com/pkg/errors with the standard library](https://github.com/placer-labs/kubechecks/pull/79) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(vcs): count renamed files' old paths and ignore replans on closed PRs](https://github.com/placer-labs/kubechecks/pull/78) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(appdir): keep tracked Applications in step with the cluster](https://github.com/placer-labs/kubechecks/pull/77) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(argo): package app files only from inside the repository](https://github.com/placer-labs/kubechecks/pull/76) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
@@ -47,9 +50,6 @@
 - [probe: path filters (wf), do not merge](https://github.com/placer-labs/kubechecks/pull/74) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(git): give each clone its own working copy and scope VCS credentials](https://github.com/placer-labs/kubechecks/pull/73) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix: do not report id as configurable, so generated import configuration is valid](https://github.com/keycloak/terraform-provider-keycloak/pull/1882) on [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) (today)
-- [refactor: remove duplicated code, no behaviour change](https://github.com/placer-labs/kubechecks/pull/72) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [ci: update pinned actions to their latest releases](https://github.com/placer-labs/kubechecks/pull/71) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [ci: run e2e, pr_build and CodeQL only for changes they consume](https://github.com/placer-labs/kubechecks/pull/70) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 
 
 

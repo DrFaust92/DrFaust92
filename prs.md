@@ -1,3 +1,6 @@
+- [fix(queue): report a check as queued while it waits (adapted from upstream #576)](https://github.com/placer-labs/kubechecks/pull/81) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [fix(events,queue): settle cancelled and timed-out checks, and never let a late event cost the head its check](https://github.com/placer-labs/kubechecks/pull/80) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [refactor: replace github.com/pkg/errors with the standard library](https://github.com/placer-labs/kubechecks/pull/79) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(vcs): count renamed files' old paths and ignore replans on closed PRs](https://github.com/placer-labs/kubechecks/pull/78) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(appdir): keep tracked Applications in step with the cluster](https://github.com/placer-labs/kubechecks/pull/77) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(argo): package app files only from inside the repository](https://github.com/placer-labs/kubechecks/pull/76) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
@@ -5,6 +8,3 @@
 - [probe: path filters (wf), do not merge](https://github.com/placer-labs/kubechecks/pull/74) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(git): give each clone its own working copy and scope VCS credentials](https://github.com/placer-labs/kubechecks/pull/73) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix: do not report id as configurable, so generated import configuration is valid](https://github.com/keycloak/terraform-provider-keycloak/pull/1882) on [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) (today)
-- [refactor: remove duplicated code, no behaviour change](https://github.com/placer-labs/kubechecks/pull/72) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [ci: update pinned actions to their latest releases](https://github.com/placer-labs/kubechecks/pull/71) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [ci: run e2e, pr_build and CodeQL only for changes they consume](https://github.com/placer-labs/kubechecks/pull/70) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
