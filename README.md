@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
-- [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) -  (1 day ago)
-- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) - Configures opinionated GKE clusters (1 day ago)
+- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (today)
 - [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (1 day ago)
+- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) - Configures opinionated GKE clusters (1 day ago)
+- [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) -  (1 day ago)
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
 - [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (1 day ago)
 - [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) - Terraform provider for Keycloak  (3 days ago)
 - [apache/airflow](https://github.com/apache/airflow) - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows (3 days ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (5 days ago)
 - [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (1 week ago)
-- [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) - Open Source Routing Machine - C&#43;&#43; backend (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -28,7 +28,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.45.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.45.1), today) - 
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.45.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.45.3), today) - 
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.14](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.14), today) - ArgoProj Helm Charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.25](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.25), today) - Jenkins helm charts
 - [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) ([v1.0.3](https://github.com/DrFaust92/terraform-provider-mapbox/releases/tag/v1.0.3), today) - 
@@ -37,19 +38,18 @@
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.5](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.5), 1 day ago) - Prometheus community Helm charts
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) ([v0.20.1](https://github.com/jianyuan/terraform-provider-sentry/releases/tag/v0.20.1), 1 day ago) - Terraform provider for Sentry
 - [percona/percona-helm-charts](https://github.com/percona/percona-helm-charts) ([ps-operator-1.3.1](https://github.com/percona/percona-helm-charts/releases/tag/ps-operator-1.3.1), 1 day ago) - Collection of Helm charts for Percona Kubernetes Operators.
-- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.11.0](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.11.0), 2 days ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
 
 #### 🔨 My recent Pull Requests
-- [refactor: remove duplicated code, no behaviour change](https://github.com/placer-labs/kubechecks/pull/69) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [ci: clean up the temporary PR image with ghcr-cleanup-action](https://github.com/placer-labs/kubechecks/pull/68) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [ci: fix the temporary chart delete on PR close](https://github.com/placer-labs/kubechecks/pull/67) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(argo): build the repo-server request the way argocd-server does](https://github.com/placer-labs/kubechecks/pull/66) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [ci: update actions, move to GoReleaser v2, add Renovate and zizmor](https://github.com/DrFaust92/terraform-provider-confluence/pull/20) on [DrFaust92/terraform-provider-confluence](https://github.com/DrFaust92/terraform-provider-confluence) (today)
-- [ci: run on ubuntu-latest and update pinned actions](https://github.com/placer-labs/okta-mcp-server/pull/62) on [placer-labs/okta-mcp-server](https://github.com/placer-labs/okta-mcp-server) (today)
-- [ci: update pinned actions](https://github.com/DrFaust92/bitbucket-go-client/pull/45) on [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) (today)
-- [ci: update pinned actions](https://github.com/FelGel/terraform-provider-mongodb/pull/60) on [FelGel/terraform-provider-mongodb](https://github.com/FelGel/terraform-provider-mongodb) (today)
-- [ci: update pinned actions](https://github.com/DrFaust92/terraform-provider-influxdb/pull/26) on [DrFaust92/terraform-provider-influxdb](https://github.com/DrFaust92/terraform-provider-influxdb) (today)
-- [ci: update pinned actions](https://github.com/DrFaust92/terraform-provider-confluent-schema-registry/pull/23) on [DrFaust92/terraform-provider-confluent-schema-registry](https://github.com/DrFaust92/terraform-provider-confluent-schema-registry) (today)
+- [fix(vcs): count renamed files' old paths and ignore replans on closed PRs](https://github.com/placer-labs/kubechecks/pull/78) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [fix(appdir): keep tracked Applications in step with the cluster](https://github.com/placer-labs/kubechecks/pull/77) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [fix(argo): package app files only from inside the repository](https://github.com/placer-labs/kubechecks/pull/76) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [probe: path filters (go), do not merge](https://github.com/placer-labs/kubechecks/pull/75) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [probe: path filters (wf), do not merge](https://github.com/placer-labs/kubechecks/pull/74) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [fix(git): give each clone its own working copy and scope VCS credentials](https://github.com/placer-labs/kubechecks/pull/73) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [fix: do not report id as configurable, so generated import configuration is valid](https://github.com/keycloak/terraform-provider-keycloak/pull/1882) on [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) (today)
+- [refactor: remove duplicated code, no behaviour change](https://github.com/placer-labs/kubechecks/pull/72) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [ci: update pinned actions to their latest releases](https://github.com/placer-labs/kubechecks/pull/71) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [ci: run e2e, pr_build and CodeQL only for changes they consume](https://github.com/placer-labs/kubechecks/pull/70) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 
 
 
