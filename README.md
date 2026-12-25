@@ -28,7 +28,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.46.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.46.1), today) - 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.10.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.10.0), today) - Prometheus community Helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.47.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.47.0), today) - 
+- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), today) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.26](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.26), today) - Jenkins helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.4.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.4.0), 1 day ago) - Traefik Proxy Helm Chart
@@ -36,10 +38,10 @@
 - [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) ([v1.0.3](https://github.com/DrFaust92/terraform-provider-mapbox/releases/tag/v1.0.3), 1 day ago) - 
 - [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) ([0.13.0](https://github.com/DrFaust92/airflow-k8s-operator/releases/tag/0.13.0), 1 day ago) - A K8s operator to manager airflow resources as custom resources
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([helm-loki-7.8.0](https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.8.0), 2 days ago) - 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.5](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.5), 2 days ago) - Prometheus community Helm charts
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) ([v0.20.1](https://github.com/jianyuan/terraform-provider-sentry/releases/tag/v0.20.1), 2 days ago) - Terraform provider for Sentry
 
 #### 🔨 My recent Pull Requests
+- [ci: pin setup-minikube and use a read-only token in the PR workflows](https://github.com/Altinity/clickhouse-operator/pull/2261) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (today)
+- [Drop unused verbs from the operator RBAC](https://github.com/Altinity/clickhouse-operator/pull/2260) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (today)
 - [feat(chart): run several replicas within known limits](https://github.com/placer-labs/kubechecks/pull/87) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [feat: run webhook registration and the catch-up on the leader only](https://github.com/placer-labs/kubechecks/pull/86) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(kustomize): package bases reached through directory symlinks as kustomize reads them](https://github.com/placer-labs/kubechecks/pull/85) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
@@ -47,9 +49,7 @@
 - [fix(appsets): recover from generator panics and report them on the PR (from upstream #571)](https://github.com/placer-labs/kubechecks/pull/83) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [feat: add announce-no-changes to keep quiet runs quiet (from upstream #561)](https://github.com/placer-labs/kubechecks/pull/82) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(queue): report a check as queued while it waits (adapted from upstream #576)](https://github.com/placer-labs/kubechecks/pull/81) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(events,queue): settle cancelled and timed-out checks, and never let a late event cost the head its check](https://github.com/placer-labs/kubechecks/pull/80) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [refactor: replace github.com/pkg/errors with the standard library](https://github.com/placer-labs/kubechecks/pull/79) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(vcs): count renamed files' old paths and ignore replans on closed PRs](https://github.com/placer-labs/kubechecks/pull/78) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 day ago)
+- [fix(events,queue): settle cancelled and timed-out checks, and never let a late event cost the head its check](https://github.com/placer-labs/kubechecks/pull/80) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 day ago)
 
 
 

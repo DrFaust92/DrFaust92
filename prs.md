@@ -1,3 +1,5 @@
+- [ci: pin setup-minikube and use a read-only token in the PR workflows](https://github.com/Altinity/clickhouse-operator/pull/2261) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (today)
+- [Drop unused verbs from the operator RBAC](https://github.com/Altinity/clickhouse-operator/pull/2260) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (today)
 - [feat(chart): run several replicas within known limits](https://github.com/placer-labs/kubechecks/pull/87) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [feat: run webhook registration and the catch-up on the leader only](https://github.com/placer-labs/kubechecks/pull/86) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(kustomize): package bases reached through directory symlinks as kustomize reads them](https://github.com/placer-labs/kubechecks/pull/85) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
@@ -5,6 +7,4 @@
 - [fix(appsets): recover from generator panics and report them on the PR (from upstream #571)](https://github.com/placer-labs/kubechecks/pull/83) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [feat: add announce-no-changes to keep quiet runs quiet (from upstream #561)](https://github.com/placer-labs/kubechecks/pull/82) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(queue): report a check as queued while it waits (adapted from upstream #576)](https://github.com/placer-labs/kubechecks/pull/81) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(events,queue): settle cancelled and timed-out checks, and never let a late event cost the head its check](https://github.com/placer-labs/kubechecks/pull/80) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [refactor: replace github.com/pkg/errors with the standard library](https://github.com/placer-labs/kubechecks/pull/79) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(vcs): count renamed files' old paths and ignore replans on closed PRs](https://github.com/placer-labs/kubechecks/pull/78) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 day ago)
+- [fix(events,queue): settle cancelled and timed-out checks, and never let a late event cost the head its check](https://github.com/placer-labs/kubechecks/pull/80) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 day ago)
