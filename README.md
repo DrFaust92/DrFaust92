@@ -28,7 +28,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.10.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.10.0), today) - Prometheus community Helm charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.4.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.4.1), today) - Prometheus community Helm charts
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.47.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.47.0), today) - 
 - [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), today) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.26](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.26), today) - Jenkins helm charts
@@ -40,16 +40,16 @@
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([helm-loki-7.8.0](https://github.com/grafana/helm-charts/releases/tag/helm-loki-7.8.0), 2 days ago) - 
 
 #### 🔨 My recent Pull Requests
+- [feat(jenkins): add rbac.agentNamespaces to launch agents in more namespaces](https://github.com/jenkinsci/helm-charts/pull/1955) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (today)
+- [fix(tools-mongodb): create export files with owner-only permissions MCP-751](https://github.com/mongodb-js/mongodb-mcp-server/pull/1815) on [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) (today)
+- [fix(argo-rollouts): Scope leader election lease permissions to the controller namespace](https://github.com/argoproj/argo-helm/pull/4322) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (today)
+- [fix(docker)!: build the default image on distroless, without a shell](https://github.com/grafana/mcp-grafana/pull/2009) on [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) (today)
+- [Grant the operator's leader election lease only in its own namespace](https://github.com/elastic/cloud-on-k8s/pull/10010) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (today)
 - [ci: pin setup-minikube and use a read-only token in the PR workflows](https://github.com/Altinity/clickhouse-operator/pull/2261) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (today)
 - [Drop unused verbs from the operator RBAC](https://github.com/Altinity/clickhouse-operator/pull/2260) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (today)
-- [feat(chart): run several replicas within known limits](https://github.com/placer-labs/kubechecks/pull/87) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [feat: run webhook registration and the catch-up on the leader only](https://github.com/placer-labs/kubechecks/pull/86) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(kustomize): package bases reached through directory symlinks as kustomize reads them](https://github.com/placer-labs/kubechecks/pull/85) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [feat: check missed pull requests at startup; re-read the head before posting](https://github.com/placer-labs/kubechecks/pull/84) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(appsets): recover from generator panics and report them on the PR (from upstream #571)](https://github.com/placer-labs/kubechecks/pull/83) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [feat: add announce-no-changes to keep quiet runs quiet (from upstream #561)](https://github.com/placer-labs/kubechecks/pull/82) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(queue): report a check as queued while it waits (adapted from upstream #576)](https://github.com/placer-labs/kubechecks/pull/81) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(events,queue): settle cancelled and timed-out checks, and never let a late event cost the head its check](https://github.com/placer-labs/kubechecks/pull/80) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 day ago)
+- [feat(chart): run several replicas within known limits](https://github.com/placer-labs/kubechecks/pull/87) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 day ago)
+- [feat: run webhook registration and the catch-up on the leader only](https://github.com/placer-labs/kubechecks/pull/86) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 day ago)
+- [fix(kustomize): package bases reached through directory symlinks as kustomize reads them](https://github.com/placer-labs/kubechecks/pull/85) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 day ago)
 
 
 
