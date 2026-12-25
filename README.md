@@ -28,9 +28,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.46.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.46.1), today) - 
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.26](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.26), today) - Jenkins helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.46.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.46.0), 1 day ago) - 
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.4.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.4.0), 1 day ago) - Traefik Proxy Helm Chart
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.14](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.14), 1 day ago) - ArgoProj Helm Charts
 - [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) ([v1.0.3](https://github.com/DrFaust92/terraform-provider-mapbox/releases/tag/v1.0.3), 1 day ago) - 
@@ -49,7 +49,7 @@
 - [fix(queue): report a check as queued while it waits (adapted from upstream #576)](https://github.com/placer-labs/kubechecks/pull/81) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [fix(events,queue): settle cancelled and timed-out checks, and never let a late event cost the head its check](https://github.com/placer-labs/kubechecks/pull/80) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [refactor: replace github.com/pkg/errors with the standard library](https://github.com/placer-labs/kubechecks/pull/79) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [fix(vcs): count renamed files' old paths and ignore replans on closed PRs](https://github.com/placer-labs/kubechecks/pull/78) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [fix(vcs): count renamed files' old paths and ignore replans on closed PRs](https://github.com/placer-labs/kubechecks/pull/78) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (1 day ago)
 
 
 
