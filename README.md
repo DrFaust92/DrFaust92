@@ -28,9 +28,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.48.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.48.2), today) - 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.11.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.11.0), today) - Prometheus community Helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.48.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.48.3), today) - 
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.4.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.4.1), 1 day ago) - Prometheus community Helm charts
 - [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), 1 day ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.15.26](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.15.26), 1 day ago) - Jenkins helm charts
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.4.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.4.0), 2 days ago) - Traefik Proxy Helm Chart
