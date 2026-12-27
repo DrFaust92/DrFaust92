@@ -28,6 +28,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) ([langfuse-2.4.3](https://github.com/langfuse/langfuse-k8s/releases/tag/langfuse-2.4.3), today) - Community-maintained Kubernetes config and Helm chart for Langfuse
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.16.1](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.16.1), today) - Jenkins helm charts
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-anker-solix-exporter-0.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-anker-solix-exporter-0.1.0), today) - Prometheus community Helm charts
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.49.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.49.0), 1 day ago) - 
@@ -37,7 +38,6 @@
 - [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), 2 days ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
 - [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.4.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.4.0), 3 days ago) - Traefik Proxy Helm Chart
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.14](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.14), 3 days ago) - ArgoProj Helm Charts
-- [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) ([v1.0.3](https://github.com/DrFaust92/terraform-provider-mapbox/releases/tag/v1.0.3), 3 days ago) - 
 
 #### 🔨 My recent Pull Requests
 - [feat(jenkins): add rbac.agentNamespaces to launch agents in more namespaces](https://github.com/jenkinsci/helm-charts/pull/1955) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (1 day ago)
