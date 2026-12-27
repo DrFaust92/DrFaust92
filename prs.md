@@ -1,3 +1,6 @@
+- [Use the current token when pod watches reconnect after a credential was rotated](https://github.com/jenkinsci/kubernetes-plugin/pull/2922) on [jenkinsci/kubernetes-plugin](https://github.com/jenkinsci/kubernetes-plugin) (today)
+- [docs(sentry_organization_repository): correct GitLab identifier and import ID](https://github.com/jianyuan/terraform-provider-sentry/pull/1089) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
+- [fix(sentry_uptime_monitor): make environment optional](https://github.com/jianyuan/terraform-provider-sentry/pull/1088) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
 - [feat(jenkins): add rbac.agentNamespaces to launch agents in more namespaces](https://github.com/jenkinsci/helm-charts/pull/1955) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (1 day ago)
 - [fix(tools-mongodb): create export files with owner-only permissions MCP-751](https://github.com/mongodb-js/mongodb-mcp-server/pull/1815) on [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) (1 day ago)
 - [fix(argo-rollouts): Scope leader election lease permissions to the controller namespace](https://github.com/argoproj/argo-helm/pull/4322) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (1 day ago)
@@ -5,6 +8,3 @@
 - [Grant the operator's leader election lease only in its own namespace](https://github.com/elastic/cloud-on-k8s/pull/10010) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (1 day ago)
 - [ci: pin setup-minikube and use a read-only token in the PR workflows](https://github.com/Altinity/clickhouse-operator/pull/2261) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (1 day ago)
 - [Drop unused verbs from the operator RBAC](https://github.com/Altinity/clickhouse-operator/pull/2260) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (1 day ago)
-- [feat(chart): run several replicas within known limits](https://github.com/placer-labs/kubechecks/pull/87) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (2 days ago)
-- [feat: run webhook registration and the catch-up on the leader only](https://github.com/placer-labs/kubechecks/pull/86) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (2 days ago)
-- [fix(kustomize): package bases reached through directory symlinks as kustomize reads them](https://github.com/placer-labs/kubechecks/pull/85) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (2 days ago)

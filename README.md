@@ -28,18 +28,21 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.51.0-alpha](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha), today) - SRE Agent - CNCF Sandbox Project
+- [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.58.0-alpha](https://github.com/robusta-dev/robusta/releases/tag/0.58.0-alpha), today) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
+- [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2635.v76a_a_12a_f6ffd](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2635.v76a_a_12a_f6ffd), today) - Jenkins plug-in that mines and analyzes data from a Git repository
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-google-health-exporter-0.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-google-health-exporter-0.1.0), today) - Prometheus community Helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.50.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.50.0), today) - 
 - [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) ([langfuse-2.4.3](https://github.com/langfuse/langfuse-k8s/releases/tag/langfuse-2.4.3), today) - Community-maintained Kubernetes config and Helm chart for Langfuse
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.16.1](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.16.1), today) - Jenkins helm charts
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-anker-solix-exporter-0.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-anker-solix-exporter-0.1.0), today) - Prometheus community Helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.49.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.49.0), 1 day ago) - 
-- [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2631.v2c03b_39b_2d8f](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2631.v2c03b_39b_2d8f), 1 day ago) - Jenkins plug-in that mines and analyzes data from a Git repository
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.11.2](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.11.2), 1 day ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), 1 day ago) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), 2 days ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
-- [traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart) ([v43.4.0](https://github.com/traefik/traefik-helm-chart/releases/tag/v43.4.0), 3 days ago) - Traefik Proxy Helm Chart
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.14](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.14), 3 days ago) - ArgoProj Helm Charts
 
 #### 🔨 My recent Pull Requests
+- [Use the current token when pod watches reconnect after a credential was rotated](https://github.com/jenkinsci/kubernetes-plugin/pull/2922) on [jenkinsci/kubernetes-plugin](https://github.com/jenkinsci/kubernetes-plugin) (today)
+- [docs(sentry_organization_repository): correct GitLab identifier and import ID](https://github.com/jianyuan/terraform-provider-sentry/pull/1089) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
+- [fix(sentry_uptime_monitor): make environment optional](https://github.com/jianyuan/terraform-provider-sentry/pull/1088) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
 - [feat(jenkins): add rbac.agentNamespaces to launch agents in more namespaces](https://github.com/jenkinsci/helm-charts/pull/1955) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (1 day ago)
 - [fix(tools-mongodb): create export files with owner-only permissions MCP-751](https://github.com/mongodb-js/mongodb-mcp-server/pull/1815) on [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) (1 day ago)
 - [fix(argo-rollouts): Scope leader election lease permissions to the controller namespace](https://github.com/argoproj/argo-helm/pull/4322) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (1 day ago)
@@ -47,9 +50,6 @@
 - [Grant the operator's leader election lease only in its own namespace](https://github.com/elastic/cloud-on-k8s/pull/10010) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (1 day ago)
 - [ci: pin setup-minikube and use a read-only token in the PR workflows](https://github.com/Altinity/clickhouse-operator/pull/2261) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (1 day ago)
 - [Drop unused verbs from the operator RBAC](https://github.com/Altinity/clickhouse-operator/pull/2260) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (1 day ago)
-- [feat(chart): run several replicas within known limits](https://github.com/placer-labs/kubechecks/pull/87) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (2 days ago)
-- [feat: run webhook registration and the catch-up on the leader only](https://github.com/placer-labs/kubechecks/pull/86) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (2 days ago)
-- [fix(kustomize): package bases reached through directory symlinks as kustomize reads them](https://github.com/placer-labs/kubechecks/pull/85) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (2 days ago)
 
 
 
