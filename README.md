@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (today)
-- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (3 days ago)
-- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (4 days ago)
-- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) - Configures opinionated GKE clusters (4 days ago)
-- [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) -  (4 days ago)
-- [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (4 days ago)
-- [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) - Terraform provider for Keycloak  (6 days ago)
-- [apache/airflow](https://github.com/apache/airflow) - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows (6 days ago)
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
+- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (4 days ago)
+- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (5 days ago)
+- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) - Configures opinionated GKE clusters (5 days ago)
+- [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) -  (5 days ago)
+- [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (5 days ago)
+- [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) - Terraform provider for Keycloak  (1 week ago)
+- [apache/airflow](https://github.com/apache/airflow) - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows (1 week ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 week ago)
-- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (1 week ago)
+- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -28,23 +28,23 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.58.0-alpha2](https://github.com/robusta-dev/robusta/releases/tag/0.58.0-alpha2), today) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.3.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.3.3), today) - Prometheus community Helm charts
-- [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2640.vf89660808c49](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2640.vf89660808c49), today) - Jenkins plug-in that mines and analyzes data from a Git repository
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.50.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.50.1), today) - 
-- [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.51.0-alpha](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha), today) - SRE Agent - CNCF Sandbox Project
-- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) ([langfuse-2.4.3](https://github.com/langfuse/langfuse-k8s/releases/tag/langfuse-2.4.3), today) - Community-maintained Kubernetes config and Helm chart for Langfuse
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.16.1](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.16.1), today) - Jenkins helm charts
-- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.11.2](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.11.2), 1 day ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
-- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), 1 day ago) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), 2 days ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
+- [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2649.v972d8457d4a_e](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2649.v972d8457d4a_e), 1 day ago) - Jenkins plug-in that mines and analyzes data from a Git repository
+- [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.27](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.27), 1 day ago) - 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.16.3](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.16.3), 1 day ago) - Jenkins helm charts
+- [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.58.0-alpha2](https://github.com/robusta-dev/robusta/releases/tag/0.58.0-alpha2), 1 day ago) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.3.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.3.3), 1 day ago) - Prometheus community Helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.50.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.50.1), 1 day ago) - 
+- [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.51.0-alpha](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha), 1 day ago) - SRE Agent - CNCF Sandbox Project
+- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) ([langfuse-2.4.3](https://github.com/langfuse/langfuse-k8s/releases/tag/langfuse-2.4.3), 1 day ago) - Community-maintained Kubernetes config and Helm chart for Langfuse
+- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.11.2](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.11.2), 2 days ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
+- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), 2 days ago) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 
 #### 🔨 My recent Pull Requests
 - [🤖🤖🤖 New data source: aws_mwaa_environment](https://github.com/hashicorp/terraform-provider-aws/pull/52049) on [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) (today)
 - [Use the current token when pod watches reconnect after a credential was rotated](https://github.com/jenkinsci/kubernetes-plugin/pull/2922) on [jenkinsci/kubernetes-plugin](https://github.com/jenkinsci/kubernetes-plugin) (today)
 - [docs(sentry_organization_repository): correct GitLab identifier and import ID](https://github.com/jianyuan/terraform-provider-sentry/pull/1089) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
 - [fix(sentry_uptime_monitor): make environment optional](https://github.com/jianyuan/terraform-provider-sentry/pull/1088) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
-- [feat(jenkins): add rbac.agentNamespaces to launch agents in more namespaces](https://github.com/jenkinsci/helm-charts/pull/1955) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (1 day ago)
+- [feat(jenkins): add rbac.agentNamespaces to launch agents in more namespaces](https://github.com/jenkinsci/helm-charts/pull/1955) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (2 days ago)
 - [fix(tools-mongodb): create export files with owner-only permissions MCP-751](https://github.com/mongodb-js/mongodb-mcp-server/pull/1815) on [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) (2 days ago)
 - [fix(argo-rollouts): Scope leader election lease permissions to the controller namespace](https://github.com/argoproj/argo-helm/pull/4322) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (2 days ago)
 - [fix(docker)!: build the default image on distroless, without a shell](https://github.com/grafana/mcp-grafana/pull/2009) on [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) (2 days ago)
