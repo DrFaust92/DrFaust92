@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (1 day ago)
+- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (today)
 - [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (4 days ago)
 - [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (5 days ago)
@@ -28,28 +28,28 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.3.4](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.3.4), today) - Prometheus community Helm charts
+- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.10.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.10.0), today) - Atlantis Helm Chart
+- [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.51.0-alpha](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha), today) - SRE Agent - CNCF Sandbox Project
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([synthetic-monitoring-agent-2.0.5](https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.5), today) - 
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.50.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.50.2), today) - 
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2649.v972d8457d4a_e](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2649.v972d8457d4a_e), 1 day ago) - Jenkins plug-in that mines and analyzes data from a Git repository
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.27](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.27), 1 day ago) - 
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.16.3](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.16.3), 1 day ago) - Jenkins helm charts
 - [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.58.0-alpha2](https://github.com/robusta-dev/robusta/releases/tag/0.58.0-alpha2), 1 day ago) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.3.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.3.3), 1 day ago) - Prometheus community Helm charts
-- [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.51.0-alpha](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha), 1 day ago) - SRE Agent - CNCF Sandbox Project
-- [langfuse/langfuse-k8s](https://github.com/langfuse/langfuse-k8s) ([langfuse-2.4.3](https://github.com/langfuse/langfuse-k8s/releases/tag/langfuse-2.4.3), 1 day ago) - Community-maintained Kubernetes config and Helm chart for Langfuse
-- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) ([v2.11.2](https://github.com/taylorwilsdon/google_workspace_mcp/releases/tag/v2.11.2), 2 days ago) - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search &amp; Drive with AI - Comprehensive Google Workspace MCP Server &amp; CLI Tool
 
 #### 🔨 My recent Pull Requests
-- [🤖🤖🤖 New data source: aws_mwaa_environment](https://github.com/hashicorp/terraform-provider-aws/pull/52049) on [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) (today)
-- [Use the current token when pod watches reconnect after a credential was rotated](https://github.com/jenkinsci/kubernetes-plugin/pull/2922) on [jenkinsci/kubernetes-plugin](https://github.com/jenkinsci/kubernetes-plugin) (today)
-- [docs(sentry_organization_repository): correct GitLab identifier and import ID](https://github.com/jianyuan/terraform-provider-sentry/pull/1089) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
-- [fix(sentry_uptime_monitor): make environment optional](https://github.com/jianyuan/terraform-provider-sentry/pull/1088) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (today)
+- [privilegedaccessmanager: add grant_activation_scheduled notification settings](https://github.com/GoogleCloudPlatform/magic-modules/pull/21284) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (today)
+- [Add singleNamespaceMode to the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/10016) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (today)
+- [feat(atlantis): default terminationGracePeriodSeconds to 3600](https://github.com/runatlantis/helm-charts/pull/643) on [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) (today)
+- [feat(atlantis): fail with a clear message when defaultTFVersion is missing](https://github.com/runatlantis/helm-charts/pull/642) on [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) (today)
+- [🤖🤖🤖 New data source: aws_mwaa_environment](https://github.com/hashicorp/terraform-provider-aws/pull/52049) on [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) (1 day ago)
+- [Use the current token when pod watches reconnect after a credential was rotated](https://github.com/jenkinsci/kubernetes-plugin/pull/2922) on [jenkinsci/kubernetes-plugin](https://github.com/jenkinsci/kubernetes-plugin) (1 day ago)
+- [docs(sentry_organization_repository): correct GitLab identifier and import ID](https://github.com/jianyuan/terraform-provider-sentry/pull/1089) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 day ago)
+- [fix(sentry_uptime_monitor): make environment optional](https://github.com/jianyuan/terraform-provider-sentry/pull/1088) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (1 day ago)
 - [feat(jenkins): add rbac.agentNamespaces to launch agents in more namespaces](https://github.com/jenkinsci/helm-charts/pull/1955) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (2 days ago)
 - [fix(tools-mongodb): create export files with owner-only permissions MCP-751](https://github.com/mongodb-js/mongodb-mcp-server/pull/1815) on [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) (2 days ago)
-- [fix(argo-rollouts): Scope leader election lease permissions to the controller namespace](https://github.com/argoproj/argo-helm/pull/4322) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (2 days ago)
-- [fix(docker)!: build the default image on distroless, without a shell](https://github.com/grafana/mcp-grafana/pull/2009) on [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) (2 days ago)
-- [Grant the operator's leader election lease only in its own namespace](https://github.com/elastic/cloud-on-k8s/pull/10010) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (2 days ago)
-- [ci: pin setup-minikube and use a read-only token in the PR workflows](https://github.com/Altinity/clickhouse-operator/pull/2261) on [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) (2 days ago)
 
 
 
