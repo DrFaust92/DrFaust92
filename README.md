@@ -5,7 +5,7 @@
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) - Jenkins helm charts (1 day ago)
 - [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) - Add Google Cloud Platform support to Terraform (1 day ago)
 - [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (1 day ago)
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (2 days ago)
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (5 days ago)
 - [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) -  (6 days ago)
 - [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) - Configures opinionated GKE clusters (6 days ago)
@@ -28,16 +28,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.17.0](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.17.0), 1 day ago) - Jenkins helm charts
+- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.11.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.11.0), today) - Atlantis Helm Chart
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.11.2](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.11.2), today) - Prometheus community Helm charts
+- [grafana/mimir](https://github.com/grafana/mimir) ([mimir-3.1.12](https://github.com/grafana/mimir/releases/tag/mimir-3.1.12), today) - Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus.
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.17.1](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.17.1), today) - Jenkins helm charts
+- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2663.v0b_866cb_91d70](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2663.v0b_866cb_91d70), 1 day ago) - Jenkins plug-in that mines and analyzes data from a Git repository
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.3.4](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.3.4), 1 day ago) - Prometheus community Helm charts
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.10.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.10.0), 1 day ago) - Atlantis Helm Chart
 - [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.51.0-alpha](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha), 1 day ago) - SRE Agent - CNCF Sandbox Project
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([synthetic-monitoring-agent-2.0.5](https://github.com/grafana/helm-charts/releases/tag/synthetic-monitoring-agent-2.0.5), 1 day ago) - 
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.50.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.50.2), 1 day ago) - 
-- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), 1 day ago) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [robjuz/helm-charts](https://github.com/robjuz/helm-charts) ([kimai2-5.0.27](https://github.com/robjuz/helm-charts/releases/tag/kimai2-5.0.27), 2 days ago) - 
-- [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ([0.58.0-alpha2](https://github.com/robusta-dev/robusta/releases/tag/0.58.0-alpha2), 2 days ago) - Better Prometheus alerts for Kubernetes - smart grouping, AI enrichment, and automatic remediation
 
 #### 🔨 My recent Pull Requests
 - [[kube-prometheus-stack] Scope the operator's kubelet permissions](https://github.com/prometheus-community/helm-charts/pull/7811) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
@@ -75,11 +75,11 @@
 
 #### 👯 Check out some of my recent followers
 
+- [pm-bhatt](https://github.com/pm-bhatt)
 - [jianyuan](https://github.com/jianyuan)
 - [giovanniclima](https://github.com/giovanniclima)
 - [dotcomjack](https://github.com/dotcomjack)
 - [Charan-knight](https://github.com/Charan-knight)
-- [JosephNiklas12](https://github.com/JosephNiklas12)
 
 #### 💬 Feedback
 
