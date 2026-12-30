@@ -4,14 +4,14 @@
 
 - [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (1 day ago)
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (1 day ago)
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (1 day ago)
 - [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) - Add Google Cloud Platform support to Terraform (2 days ago)
 - [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (2 days ago)
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (2 days ago)
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) - Jenkins helm charts (2 days ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (6 days ago)
-- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (1 week ago)
 - [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) -  (1 week ago)
 - [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) -  (1 week ago)
+- [terraform-google-modules/terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) - Configures opinionated GKE clusters (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -28,20 +28,20 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-redis-exporter-6.41.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-redis-exporter-6.41.1), today) - Prometheus community Helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.54.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.54.0), today) - 
+- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 1 day ago) - 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.53.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.53.0), 1 day ago) - 
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0-alpha.2](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0-alpha.2), 1 day ago) - Next Generation Agentic Proxy for AI Agents and MCP servers
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.18.0](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.18.0), 1 day ago) - Jenkins helm charts
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.13.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.13.1), 1 day ago) - Prometheus community Helm charts
 - [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.12.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.12.0), 1 day ago) - Atlantis Helm Chart
 - [grafana/mimir](https://github.com/grafana/mimir) ([mimir-3.1.12](https://github.com/grafana/mimir/releases/tag/mimir-3.1.12), 1 day ago) - Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus.
-- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), 1 day ago) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2663.v0b_866cb_91d70](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2663.v0b_866cb_91d70), 2 days ago) - Jenkins plug-in that mines and analyzes data from a Git repository
 - [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ([0.51.0-alpha](https://github.com/HolmesGPT/holmesgpt/releases/tag/0.51.0-alpha), 2 days ago) - SRE Agent - CNCF Sandbox Project
 
 #### 🔨 My recent Pull Requests
-- [[kube-prometheus-stack] Scope the operator's kubelet permissions](https://github.com/prometheus-community/helm-charts/pull/7811) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
-- [artifactregistry: default location to the provider region on import and for rules](https://github.com/GoogleCloudPlatform/magic-modules/pull/21314) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (today)
+- [[kube-prometheus-stack] Scope the operator's kubelet permissions](https://github.com/prometheus-community/helm-charts/pull/7811) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
+- [artifactregistry: default location to the provider region on import and for rules](https://github.com/GoogleCloudPlatform/magic-modules/pull/21314) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (1 day ago)
 - [[kube-prometheus-stack] Let the operator manage DaemonSets when PrometheusAgentDaemonSet is on](https://github.com/prometheus-community/helm-charts/pull/7810) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
 - [privilegedaccessmanager: add grant_activation_scheduled notification settings](https://github.com/GoogleCloudPlatform/magic-modules/pull/21284) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (1 day ago)
 - [Add singleNamespaceMode to the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/10016) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (1 day ago)
