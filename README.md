@@ -28,28 +28,28 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.54.1](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.54.1), today) - 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.14.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.14.0), today) - Prometheus community Helm charts
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.21.1](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.21.1), today) - ArgoProj Helm Charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-windows-exporter-0.14.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-windows-exporter-0.14.3), today) - Prometheus community Helm charts
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.21.2](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.21.2), today) - ArgoProj Helm Charts
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.1](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.1), today) - OpenTelemetry Helm Charts
+- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0), today) - Next Generation Agentic Proxy for AI Agents and MCP servers
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.54.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.54.2), today) - 
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.18.1](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.18.1), today) - Jenkins helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 1 day ago) - 
-- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0-alpha.2](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0-alpha.2), 1 day ago) - Next Generation Agentic Proxy for AI Agents and MCP servers
 - [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.12.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.12.0), 1 day ago) - Atlantis Helm Chart
 - [grafana/mimir](https://github.com/grafana/mimir) ([mimir-3.1.12](https://github.com/grafana/mimir/releases/tag/mimir-3.1.12), 1 day ago) - Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus.
-- [jenkinsci/git-forensics-plugin](https://github.com/jenkinsci/git-forensics-plugin) ([4.2663.v0b_866cb_91d70](https://github.com/jenkinsci/git-forensics-plugin/releases/tag/4.2663.v0b_866cb_91d70), 2 days ago) - Jenkins plug-in that mines and analyzes data from a Git repository
 
 #### 🔨 My recent Pull Requests
+- [docs: generate an OpenAPI spec for the HTTP API from the parameter parsers](https://github.com/Project-OSRM/osrm-backend/pull/7898) on [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) (today)
+- [feat(jenkins): reduce the agent role to what the Kubernetes plugin uses](https://github.com/jenkinsci/helm-charts/pull/1971) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (today)
+- [storageftp: add desired_state to server](https://github.com/GoogleCloudPlatform/magic-modules/pull/21340) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (today)
 - [[kube-prometheus-stack] Scope the operator's kubelet permissions](https://github.com/prometheus-community/helm-charts/pull/7811) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
 - [artifactregistry: default location to the provider region on import and for rules](https://github.com/GoogleCloudPlatform/magic-modules/pull/21314) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (1 day ago)
-- [[kube-prometheus-stack] Let the operator manage DaemonSets when PrometheusAgentDaemonSet is on](https://github.com/prometheus-community/helm-charts/pull/7810) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
-- [privilegedaccessmanager: add grant_activation_scheduled notification settings](https://github.com/GoogleCloudPlatform/magic-modules/pull/21284) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (1 day ago)
-- [Add singleNamespaceMode to the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/10016) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (1 day ago)
-- [feat(atlantis): default terminationGracePeriodSeconds to 3600](https://github.com/runatlantis/helm-charts/pull/643) on [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) (1 day ago)
-- [feat(atlantis): fail with a clear message when defaultTFVersion is missing](https://github.com/runatlantis/helm-charts/pull/642) on [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) (1 day ago)
-- [🤖🤖🤖 New data source: aws_mwaa_environment](https://github.com/hashicorp/terraform-provider-aws/pull/52049) on [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) (2 days ago)
-- [Use the current token when pod watches reconnect after a credential was rotated](https://github.com/jenkinsci/kubernetes-plugin/pull/2922) on [jenkinsci/kubernetes-plugin](https://github.com/jenkinsci/kubernetes-plugin) (3 days ago)
-- [docs(sentry_organization_repository): correct GitLab identifier and import ID](https://github.com/jianyuan/terraform-provider-sentry/pull/1089) on [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) (3 days ago)
+- [[kube-prometheus-stack] Let the operator manage DaemonSets when PrometheusAgentDaemonSet is on](https://github.com/prometheus-community/helm-charts/pull/7810) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (2 days ago)
+- [privilegedaccessmanager: add grant_activation_scheduled notification settings](https://github.com/GoogleCloudPlatform/magic-modules/pull/21284) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (2 days ago)
+- [Add singleNamespaceMode to the eck-operator chart](https://github.com/elastic/cloud-on-k8s/pull/10016) on [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) (2 days ago)
+- [feat(atlantis): default terminationGracePeriodSeconds to 3600](https://github.com/runatlantis/helm-charts/pull/643) on [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) (2 days ago)
+- [feat(atlantis): fail with a clear message when defaultTFVersion is missing](https://github.com/runatlantis/helm-charts/pull/642) on [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) (2 days ago)
 
 
 
