@@ -28,16 +28,16 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.2](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.2), today) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.54.5](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.54.5), today) - 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.14.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.14.1), today) - Prometheus community Helm charts
+- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.19.0](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.19.0), 1 day ago) - Jenkins helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.54.3](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.54.3), 1 day ago) - 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-windows-exporter-0.14.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-windows-exporter-0.14.3), 1 day ago) - Prometheus community Helm charts
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.21.2](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.21.2), 1 day ago) - ArgoProj Helm Charts
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.1](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.1), 1 day ago) - OpenTelemetry Helm Charts
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0), 1 day ago) - Next Generation Agentic Proxy for AI Agents and MCP servers
-- [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), 1 day ago) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 2 days ago) - 
 - [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.12.0](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.12.0), 2 days ago) - Atlantis Helm Chart
-- [grafana/mimir](https://github.com/grafana/mimir) ([mimir-3.1.12](https://github.com/grafana/mimir/releases/tag/mimir-3.1.12), 2 days ago) - Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus.
 
 #### 🔨 My recent Pull Requests
 - [docs: generate an OpenAPI spec for the HTTP API from the parameter parsers](https://github.com/Project-OSRM/osrm-backend/pull/7898) on [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) (today)
