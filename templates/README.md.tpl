@@ -26,8 +26,9 @@ PULL_REQUESTS_PLACEHOLDER
 */}}
 
 #### 🎙️ My recent podcasts
-- [https://youtu.be/UGsZ34RBAjs?si=yJHwGc1pjmaTyK2l](Contributing to the Terraform AWS Provider with Ilia Lazebnik - The IaC Podcast)
-- [https://www.youtube.com/live/aAdit9BdGu0?si=TZiXvFs6vhfIUfIC](Terraform AWS provider with Ilia Lazebnik - Anton Babenko)
+- [Herding Squirrels Episode 09 with Ilia Lazebnik](https://open.spotify.com/episode/5FRM4Ccb8Eo85x080IXt6j) - Herding Squirrels
+- [Contributing to the Terraform AWS Provider with Ilia Lazebnik](https://youtu.be/UGsZ34RBAjs) - The IaC Podcast
+- [Terraform AWS provider with Ilia Lazebnik](https://www.youtube.com/live/aAdit9BdGu0) - Anton Babenko
 
 #### ⭐ Recent Stars
 {{range recentStars 10}}
