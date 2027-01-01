@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Ilia, Senior Director of Engineering, Infrastructure at [Placer.ai](https://www.placer.ai) and a core contributor to the [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws). I spend most of my open source time on Terraform providers and Helm charts, with 2,100+ merged pull requests to public repositories so far. More about me at [ilialazebnik.com](https://ilialazebnik.com).
+I'm Ilia, Senior Director of Engineering, Infrastructure at [Placer.ai](https://www.placer.ai) and a longtime contributor to the [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws). I spend most of my open source time on Terraform providers and Helm charts, with 2,100+ merged pull requests to public repositories so far. More about me at [ilialazebnik.com](https://ilialazebnik.com).
 
 #### 🛠️ Projects I maintain
 
