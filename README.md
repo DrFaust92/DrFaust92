@@ -2,14 +2,14 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - ArgoProj Helm Charts (1 day ago)
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) - Jenkins helm charts (1 day ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (2 days ago)
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (2 days ago)
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (2 days ago)
-- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (3 days ago)
-- [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) - Add Google Cloud Platform support to Terraform (3 days ago)
-- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes (6 days ago)
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - ArgoProj Helm Charts (2 days ago)
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) - Jenkins helm charts (2 days ago)
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (3 days ago)
+- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (3 days ago)
+- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (3 days ago)
+- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (4 days ago)
+- [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) - Add Google Cloud Platform support to Terraform (4 days ago)
+- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes (1 week ago)
 - [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (1 week ago)
 - [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) -  (1 week ago)
 
@@ -28,28 +28,28 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.54.7](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.54.7), today) - 
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.2](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.2), today) - OpenTelemetry Helm Charts
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-97.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-97.3.1), today) - Prometheus community Helm charts
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.13.1](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.13.1), today) - Atlantis Helm Chart
-- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.2](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.2), today) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.54.8](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.54.8), today) - 
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.19.1](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.19.1), today) - Jenkins helm charts
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.19.0](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.19.0), 1 day ago) - Jenkins helm charts
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.21.2](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.21.2), 1 day ago) - ArgoProj Helm Charts
-- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0), 1 day ago) - Agentgateway is a next Generation Agentic Proxy for AI Agents and MCP servers
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 2 days ago) - 
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.2](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.2), 1 day ago) - OpenTelemetry Helm Charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-97.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-97.3.1), 1 day ago) - Prometheus community Helm charts
+- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.13.1](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.13.1), 1 day ago) - Atlantis Helm Chart
+- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.2](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.2), 1 day ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.21.2](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.21.2), 2 days ago) - ArgoProj Helm Charts
+- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0), 2 days ago) - Agentgateway is a next Generation Agentic Proxy for AI Agents and MCP servers
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 3 days ago) - 
 
 #### 🔨 My recent Pull Requests
+- [fix(controller): don't crash when syncing an Istio DestinationRule fails](https://github.com/argoproj/argo-rollouts/pull/5360) on [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) (today)
+- [fix(argo-rollouts)!: drop ConfigMap write permissions for the Gateway API plugin](https://github.com/argoproj/argo-helm/pull/4330) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (today)
 - [[kube-prometheus-stack] Delete Prometheus and Alertmanager before the operator on uninstall](https://github.com/prometheus-community/helm-charts/pull/7837) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
 - [[kube-prometheus-stack] Add an experimental agent for control-plane metrics on 127.0.0.1](https://github.com/prometheus-community/helm-charts/pull/7835) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
 - [[prometheus-couchdb-exporter] Fix the Ingress on Kubernetes 1.22+ and remove PSP support](https://github.com/prometheus-community/helm-charts/pull/7834) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
 - [docs: generate an OpenAPI spec for the HTTP API from the parameter parsers](https://github.com/Project-OSRM/osrm-backend/pull/7898) on [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) (1 day ago)
 - [feat(jenkins): reduce the agent role to what the Kubernetes plugin uses](https://github.com/jenkinsci/helm-charts/pull/1971) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (1 day ago)
 - [storageftp: add desired_state to server](https://github.com/GoogleCloudPlatform/magic-modules/pull/21340) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (1 day ago)
-- [[kube-prometheus-stack] Scope the operator's kubelet permissions](https://github.com/prometheus-community/helm-charts/pull/7811) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (2 days ago)
-- [artifactregistry: default location to the provider region on import and for rules](https://github.com/GoogleCloudPlatform/magic-modules/pull/21314) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (2 days ago)
-- [[kube-prometheus-stack] Let the operator manage DaemonSets when PrometheusAgentDaemonSet is on](https://github.com/prometheus-community/helm-charts/pull/7810) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (3 days ago)
-- [privilegedaccessmanager: add grant_activation_scheduled notification settings](https://github.com/GoogleCloudPlatform/magic-modules/pull/21284) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (3 days ago)
+- [[kube-prometheus-stack] Scope the operator's kubelet permissions](https://github.com/prometheus-community/helm-charts/pull/7811) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (3 days ago)
+- [artifactregistry: default location to the provider region on import and for rules](https://github.com/GoogleCloudPlatform/magic-modules/pull/21314) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (3 days ago)
 
 
 
