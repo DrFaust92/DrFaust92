@@ -2,6 +2,7 @@ name: Update README
 
 on:
   push:
+    branches: [main]
   schedule:
     - cron: "0 */1 * * *"
 
@@ -12,17 +13,18 @@ jobs:
     steps:
       - uses: actions/checkout@master
 
-      - uses: muesli/readme-scribe@master
+      # muesli/readme-scribe only wraps this image, unpinned, so run it directly by digest
+      - uses: docker://fribbledom/markscribe@sha256:97576ac6779e1be65eb9a11a241f5b873b4eae065cd9a9e1f1241add2cae60f4
         env:
           GITHUB_TOKEN: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
         with:
-          template: "templates/README.md.tpl"
-          writeTo: "README.md"
+          args: -write README.md templates/README.md.tpl
 
       - name: Render pull requests
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          cd "$RUNNER_TEMP"
           cat > q.json <<'JSON'
           {"query":"query { user(login: \"DrFaust92\") { pullRequests(first: 20, orderBy: {field: CREATED_AT, direction: DESC}) { edges { node { title url createdAt repository { nameWithOwner url isPrivate } } } } } }"}
           JSON
@@ -43,6 +45,7 @@ jobs:
                 elif $s < 5184000  then "1 month ago"
                 else "\(($s/2592000)|floor) months ago" end;
             [ .data.user.pullRequests.edges[].node
+              | select(. != null)
               | select(.repository.isPrivate | not)
               | select(.repository.nameWithOwner != "DrFaust92/DrFaust92") ][0:10]
             | .[]
@@ -50,10 +53,11 @@ jobs:
           ' resp.json > prs.md
 
           test -s prs.md
+          cd "$GITHUB_WORKSPACE"
           python3 - <<'PY'
-          import pathlib
+          import os, pathlib
           readme = pathlib.Path("README.md")
-          prs = pathlib.Path("prs.md").read_text().rstrip("\n")
+          prs = pathlib.Path(os.environ["RUNNER_TEMP"], "prs.md").read_text().rstrip("\n")
           text = readme.read_text()
           assert "PULL_REQUESTS_PLACEHOLDER" in text, "placeholder missing"
           readme.write_text(text.replace("PULL_REQUESTS_PLACEHOLDER", prs))
@@ -64,6 +68,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           commit_message: Update generated README
+          file_pattern: README.md
           branch: main
           commit_user_name: readme-scribe 🤖
           commit_user_email: actions@github.com
