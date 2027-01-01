@@ -1,85 +1,52 @@
 ### Hi there 👋
 
-#### 👷 Check out what I'm currently working on
+I'm Ilia, Senior Director of Infrastructure at [Placer.ai](https://www.placer.ai) and a core contributor to the [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws). I spend most of my open source time on Terraform providers and Helm charts, with 6,800+ merged pull requests on GitHub so far.
 
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - ArgoProj Helm Charts (2 days ago)
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) - Jenkins helm charts (2 days ago)
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts (3 days ago)
-- [jianyuan/terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) - Terraform provider for Sentry (3 days ago)
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) - Atlantis Helm Chart (3 days ago)
-- [jenkinsci/gcs-jobcacher-storage-plugin](https://github.com/jenkinsci/gcs-jobcacher-storage-plugin) - Jenkins Job Cacher storage extension for Google Cloud Storage using Application Default Credentials (ADC / Workload Identity), not HMAC (4 days ago)
-- [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) - Add Google Cloud Platform support to Terraform (4 days ago)
-- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes (1 week ago)
-- [elastic/cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) - Elastic Cloud on Kubernetes (1 week ago)
-- [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) -  (1 week ago)
+#### 🛠️ Projects I maintain
 
-#### 🌱 My latest projects
+- [terraform-provider-airflow](https://github.com/DrFaust92/terraform-provider-airflow) - Terraform provider for Apache Airflow
+- [terraform-provider-bitbucket](https://github.com/DrFaust92/terraform-provider-bitbucket) - Terraform provider for Bitbucket Cloud
+- [airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - Kubernetes operator for managing Airflow resources as custom resources
 
-- [DrFaust92/renovate-jenkins-constraints-repro](https://github.com/DrFaust92/renovate-jenkins-constraints-repro) - Minimal reproduction: jenkins-plugins constraintsFiltering drops all releases
-- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources
-- [DrFaust92/terraform-provider-mapbox](https://github.com/DrFaust92/terraform-provider-mapbox) - 
-- [DrFaust92/bitbucket-go-client](https://github.com/DrFaust92/bitbucket-go-client) - 
-- [DrFaust92/terraform-grafana-stackdriver-module](https://github.com/DrFaust92/terraform-grafana-stackdriver-module) - Terraform module which creates a Grafana Stackdriver data source with a minimal GCP service account.
-- [DrFaust92/terraform-kubernetes-efs-csi-driver](https://github.com/DrFaust92/terraform-kubernetes-efs-csi-driver) - Terraform module which creates Kubernetes EFS CSI driver resources on AWS EKS.
-- [DrFaust92/terraform-kubernetes-ebs-csi-driver](https://github.com/DrFaust92/terraform-kubernetes-ebs-csi-driver) - Terraform module which creates Kubernetes EBS CSI controller resources on AWS EKS.
-- [DrFaust92/coralogix-fluntd-terraform](https://github.com/DrFaust92/coralogix-fluntd-terraform) - Terraform module to create a 
-- [DrFaust92/examples](https://github.com/DrFaust92/examples) - Code Examples from my blog posts
-- [DrFaust92/terraform-aws-tgw](https://github.com/DrFaust92/terraform-aws-tgw) - Terraform module which creates TGW resources on AWS
+#### 🤝 Projects I contribute to
+
+- [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) - Terraform AWS provider
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts
+- [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) - Generator for the Terraform Google Cloud provider
+- [terraform-aws-modules/terraform-aws-vpc](https://github.com/terraform-aws-modules/terraform-aws-vpc) - Terraform module for AWS VPCs
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - Helm charts for the Argo projects
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.4.0), today) - Prometheus community Helm charts
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.19.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.19.2), today) - Jenkins helm charts
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.55.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.55.0), today) - 
 - [SeleniumHQ/docker-selenium](https://github.com/SeleniumHQ/docker-selenium) ([nightly](https://github.com/SeleniumHQ/docker-selenium/releases/tag/nightly), today) - Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.2](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.2), 1 day ago) - OpenTelemetry Helm Charts
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-97.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-97.3.1), 1 day ago) - Prometheus community Helm charts
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.13.1](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.13.1), 1 day ago) - Atlantis Helm Chart
-- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.2](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.2), 1 day ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.21.2](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.21.2), 2 days ago) - ArgoProj Helm Charts
-- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) ([v1.9.0](https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0), 2 days ago) - Agentgateway is a next Generation Agentic Proxy for AI Agents and MCP servers
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([mimir-distributed-6.2.4](https://github.com/grafana/helm-charts/releases/tag/mimir-distributed-6.2.4), 3 days ago) - 
 
 #### 🔨 My recent Pull Requests
+- [chore(deps): bump opa and the dump_crds Kubernetes modules](https://github.com/placer-labs/kubechecks/pull/88) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
+- [ci: make ci-complete report failures of all jobs](https://github.com/Project-OSRM/osrm-backend/pull/7922) on [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) (today)
 - [fix(controller): don't crash when syncing an Istio DestinationRule fails](https://github.com/argoproj/argo-rollouts/pull/5360) on [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) (today)
 - [fix(argo-rollouts)!: drop ConfigMap write permissions for the Gateway API plugin](https://github.com/argoproj/argo-helm/pull/4330) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (today)
 - [[kube-prometheus-stack] Delete Prometheus and Alertmanager before the operator on uninstall](https://github.com/prometheus-community/helm-charts/pull/7837) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
 - [[kube-prometheus-stack] Add an experimental agent for control-plane metrics on 127.0.0.1](https://github.com/prometheus-community/helm-charts/pull/7835) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
 - [[prometheus-couchdb-exporter] Fix the Ingress on Kubernetes 1.22+ and remove PSP support](https://github.com/prometheus-community/helm-charts/pull/7834) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
-- [docs: generate an OpenAPI spec for the HTTP API from the parameter parsers](https://github.com/Project-OSRM/osrm-backend/pull/7898) on [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) (1 day ago)
-- [feat(jenkins): reduce the agent role to what the Kubernetes plugin uses](https://github.com/jenkinsci/helm-charts/pull/1971) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (1 day ago)
-- [storageftp: add desired_state to server](https://github.com/GoogleCloudPlatform/magic-modules/pull/21340) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (1 day ago)
-- [[kube-prometheus-stack] Scope the operator's kubelet permissions](https://github.com/prometheus-community/helm-charts/pull/7811) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (3 days ago)
-- [artifactregistry: default location to the provider region on import and for rules](https://github.com/GoogleCloudPlatform/magic-modules/pull/21314) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (3 days ago)
+- [docs: generate an OpenAPI spec for the HTTP API from the parameter parsers](https://github.com/Project-OSRM/osrm-backend/pull/7898) on [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) (2 days ago)
+- [feat(jenkins): reduce the agent role to what the Kubernetes plugin uses](https://github.com/jenkinsci/helm-charts/pull/1971) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (2 days ago)
+- [storageftp: add desired_state to server](https://github.com/GoogleCloudPlatform/magic-modules/pull/21340) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (2 days ago)
 
+#### 📜 Selected writing
 
+- [Managing Airflow Resources The IaC Way With Terraform](https://engineering.placer.ai/managing-airflow-resources-the-iac-way-with-terraform-ea5b8db573ad)
+- [Managing your software packages in AWS CodeArtifact](https://medium.com/@ilia.lazebnik/managing-your-software-packages-in-aws-codeartifact-12d00053e243)
+- [Securing EFS File Systems with Terraform: IAM](https://medium.com/@ilia.lazebnik/securing-efs-file-systems-with-terraform-iam-d2a066c198ab)
+- [Simplifying AWS Private API Gateway VPC Endpoint Association with Terraform](https://medium.com/@ilia.lazebnik/simplifying-aws-private-api-gateway-vpc-endpoint-association-with-terraform-b379a247afbf)
 
-#### 🎙️ My recent podcasts
-- [https://youtu.be/UGsZ34RBAjs?si=yJHwGc1pjmaTyK2l](Contributing to the Terraform AWS Provider with Ilia Lazebnik - The IaC Podcast)
-- [https://www.youtube.com/live/aAdit9BdGu0?si=TZiXvFs6vhfIUfIC](Terraform AWS provider with Ilia Lazebnik - Anton Babenko)
-
-#### ⭐ Recent Stars
-
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) - Free, local plugin that keeps tool output out of your coding agent&#39;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. (5 months ago)
-- [databricks/terraform-provider-databricks](https://github.com/databricks/terraform-provider-databricks) - Databricks Terraform Provider (7 months ago)
-- [grafana-cold-storage/xk6-python](https://github.com/grafana-cold-storage/xk6-python) - Write k6 tests in Python (9 months ago)
-- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - A K8s operator to manager airflow resources as custom resources (1 year ago)
-- [usestrix/strix](https://github.com/usestrix/strix) - Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. (1 year ago)
-- [streamlit/streamlit](https://github.com/streamlit/streamlit) - Streamlit — The agent-native framework for data apps and dashboards. (1 year ago)
-- [jonasasx/terraform-registry-mirror](https://github.com/jonasasx/terraform-registry-mirror) -  (1 year ago)
-- [open-webui/helm-charts](https://github.com/open-webui/helm-charts) -  (1 year ago)
-- [reconmap/reconmap](https://github.com/reconmap/reconmap) - Open-source security testing platform for small and medium teams. Scope the engagement, assign the work, scan web apps, code and dependencies, and generate the report. Automation and AI handle the repetitive parts, on your own infrastructure if you want. (2 years ago)
-- [prequel-dev/cre](https://github.com/prequel-dev/cre) - Common Reliability Enumerations (CREs) developed by the community 📖 (2 years ago)
-
-#### ❤️ These awesome people sponsor me (thank you!)
-
-
-#### 👯 Check out some of my recent followers
-
-- [pm-bhatt](https://github.com/pm-bhatt)
-- [jianyuan](https://github.com/jianyuan)
-- [giovanniclima](https://github.com/giovanniclima)
-- [dotcomjack](https://github.com/dotcomjack)
-- [Charan-knight](https://github.com/Charan-knight)
+#### 🎙️ Podcasts
+- [Herding Squirrels Episode 09 with Ilia Lazebnik](https://open.spotify.com/episode/5FRM4Ccb8Eo85x080IXt6j) - Herding Squirrels
+- [Contributing to the Terraform AWS Provider with Ilia Lazebnik](https://youtu.be/UGsZ34RBAjs) - The IaC Podcast
+- [Terraform AWS provider with Ilia Lazebnik](https://www.youtube.com/live/aAdit9BdGu0) - Anton Babenko
 
 #### 💬 Feedback
 
