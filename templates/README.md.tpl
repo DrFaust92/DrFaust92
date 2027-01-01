@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Ilia, Senior Director of Infrastructure at [Placer.ai](https://www.placer.ai) and a core contributor to the [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws). I spend most of my open source time on Terraform providers and Helm charts, with 6,800+ merged pull requests on GitHub so far.
+I'm Ilia, Senior Director of Engineering, Infrastructure at [Placer.ai](https://www.placer.ai) and a core contributor to the [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws). I spend most of my open source time on Terraform providers and Helm charts, with 2,100+ merged pull requests to public repositories so far. More about me at [ilialazebnik.com](https://ilialazebnik.com).
 
 #### 🛠️ Projects I maintain
 
@@ -17,8 +17,8 @@ I'm Ilia, Senior Director of Infrastructure at [Placer.ai](https://www.placer.ai
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - Helm charts for the Argo projects
 
 #### 🔭 Latest releases I've contributed to
-{{range recentReleases 5}}
-- [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{humanize .LastRelease.PublishedAt}}) - {{.Description}}
+{{range recentReleases 6}}{{if ne .LastRelease.TagName "nightly"}}
+- [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{humanize .LastRelease.PublishedAt}}){{with .Description}} - {{.}}{{end}}{{end}}
 {{- end}}
 
 #### 🔨 My recent Pull Requests
@@ -31,7 +31,7 @@ PULL_REQUESTS_PLACEHOLDER
 - [Securing EFS File Systems with Terraform: IAM](https://medium.com/@ilia.lazebnik/securing-efs-file-systems-with-terraform-iam-d2a066c198ab)
 - [Simplifying AWS Private API Gateway VPC Endpoint Association with Terraform](https://medium.com/@ilia.lazebnik/simplifying-aws-private-api-gateway-vpc-endpoint-association-with-terraform-b379a247afbf)
 
-#### 🎙️ Podcasts
+#### 🎙️ My recent podcasts
 - [Herding Squirrels Episode 09 with Ilia Lazebnik](https://open.spotify.com/episode/5FRM4Ccb8Eo85x080IXt6j) - Herding Squirrels
 - [Contributing to the Terraform AWS Provider with Ilia Lazebnik](https://youtu.be/UGsZ34RBAjs) - The IaC Podcast
 - [Terraform AWS provider with Ilia Lazebnik](https://www.youtube.com/live/aAdit9BdGu0) - Anton Babenko
@@ -42,6 +42,7 @@ Say Hello, I don't bite!
 
 #### 📫 How to reach me
 
+- Website: https://ilialazebnik.com
 - LinkedIn: https://www.linkedin.com/in/ilialaz/
 - Blog: https://medium.com/@ilia.lazebnik
 
