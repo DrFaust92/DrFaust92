@@ -17,9 +17,7 @@ I'm Ilia, Senior Director of Engineering, Infrastructure at [Placer.ai](https://
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - Helm charts for the Argo projects
 
 #### 🔭 Latest releases I've contributed to
-{{range recentReleases 6}}{{if ne .LastRelease.TagName "nightly"}}
-- [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{humanize .LastRelease.PublishedAt}}){{with .Description}} - {{.}}{{end}}{{end}}
-{{- end}}
+RELEASES_PLACEHOLDER
 
 #### 🔨 My recent Pull Requests
 PULL_REQUESTS_PLACEHOLDER
@@ -45,7 +43,3 @@ Say Hello, I don't bite!
 - Website: https://ilialazebnik.com
 - LinkedIn: https://www.linkedin.com/in/ilialaz/
 - Blog: https://medium.com/@ilia.lazebnik
-
-Want your own self-generating profile page? Check out [readme-scribe](https://github.com/muesli/readme-scribe)!
-
-<!-- comments will be preserved -->
