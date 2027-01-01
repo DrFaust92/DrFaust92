@@ -1,49 +1,40 @@
 ### Hi there 👋
 
-#### 👷 Check out what I'm currently working on
-{{range recentContributions 10}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .OccurredAt}})
-{{- end}}
+I'm Ilia, Senior Director of Infrastructure at [Placer.ai](https://www.placer.ai) and a core contributor to the [Terraform AWS provider](https://github.com/hashicorp/terraform-provider-aws). I spend most of my open source time on Terraform providers and Helm charts, with 6,800+ merged pull requests on GitHub so far.
 
-#### 🌱 My latest projects
-{{range recentRepos 10}}
-- [{{.Name}}]({{.URL}}) - {{.Description}}
-{{- end}}
+#### 🛠️ Projects I maintain
+
+- [terraform-provider-airflow](https://github.com/DrFaust92/terraform-provider-airflow) - Terraform provider for Apache Airflow
+- [terraform-provider-bitbucket](https://github.com/DrFaust92/terraform-provider-bitbucket) - Terraform provider for Bitbucket Cloud
+- [airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) - Kubernetes operator for managing Airflow resources as custom resources
+
+#### 🤝 Projects I contribute to
+
+- [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) - Terraform AWS provider
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) - Prometheus community Helm charts
+- [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) - Generator for the Terraform Google Cloud provider
+- [terraform-aws-modules/terraform-aws-vpc](https://github.com/terraform-aws-modules/terraform-aws-vpc) - Terraform module for AWS VPCs
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - Helm charts for the Argo projects
 
 #### 🔭 Latest releases I've contributed to
-{{range recentReleases 10}}
+{{range recentReleases 5}}
 - [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{humanize .LastRelease.PublishedAt}}) - {{.Description}}
 {{- end}}
 
 #### 🔨 My recent Pull Requests
 PULL_REQUESTS_PLACEHOLDER
 
-{{/*
-#### 📜 My recent blog posts
-{{range rss "https://medium.com/feed/@ilia.lazebnik" 5 userAgent="Mozilla/5.0" }}
-- [{{.Title}}]({{.URL}}) ({{humanize .PublishedAt}})
-{{- end}}
-*/}}
+#### 📜 Selected writing
 
-#### 🎙️ My recent podcasts
+- [Managing Airflow Resources The IaC Way With Terraform](https://engineering.placer.ai/managing-airflow-resources-the-iac-way-with-terraform-ea5b8db573ad)
+- [Managing your software packages in AWS CodeArtifact](https://medium.com/@ilia.lazebnik/managing-your-software-packages-in-aws-codeartifact-12d00053e243)
+- [Securing EFS File Systems with Terraform: IAM](https://medium.com/@ilia.lazebnik/securing-efs-file-systems-with-terraform-iam-d2a066c198ab)
+- [Simplifying AWS Private API Gateway VPC Endpoint Association with Terraform](https://medium.com/@ilia.lazebnik/simplifying-aws-private-api-gateway-vpc-endpoint-association-with-terraform-b379a247afbf)
+
+#### 🎙️ Podcasts
 - [Herding Squirrels Episode 09 with Ilia Lazebnik](https://open.spotify.com/episode/5FRM4Ccb8Eo85x080IXt6j) - Herding Squirrels
 - [Contributing to the Terraform AWS Provider with Ilia Lazebnik](https://youtu.be/UGsZ34RBAjs) - The IaC Podcast
 - [Terraform AWS provider with Ilia Lazebnik](https://www.youtube.com/live/aAdit9BdGu0) - Anton Babenko
-
-#### ⭐ Recent Stars
-{{range recentStars 10}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .StarredAt}})
-{{- end}}
-
-#### ❤️ These awesome people sponsor me (thank you!)
-{{range sponsors 5}}
-- [{{.User.Login}}]({{.User.URL}}) ({{humanize .CreatedAt}})
-{{- end}}
-
-#### 👯 Check out some of my recent followers
-{{range followers 5}}
-- [{{.Login}}]({{.URL}})
-{{- end}}
 
 #### 💬 Feedback
 
