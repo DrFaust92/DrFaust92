@@ -17,7 +17,6 @@ I'm Ilia, Senior Director of Engineering, Infrastructure at [Placer.ai](https://
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - Helm charts for the Argo projects
 
 #### 🔭 Latest releases I've contributed to
-
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.4.0), today) - Prometheus community Helm charts
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.19.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.19.2), today) - Jenkins helm charts
 - [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.55.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.55.0), today)
@@ -57,7 +56,3 @@ Say Hello, I don't bite!
 - Website: https://ilialazebnik.com
 - LinkedIn: https://www.linkedin.com/in/ilialaz/
 - Blog: https://medium.com/@ilia.lazebnik
-
-Want your own self-generating profile page? Check out [readme-scribe](https://github.com/muesli/readme-scribe)!
-
-
