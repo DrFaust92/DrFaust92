@@ -25,6 +25,9 @@ I'm Ilia, Senior Director of Infrastructure at [Placer.ai](https://www.placer.ai
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.2](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.2), 1 day ago) - OpenTelemetry Helm Charts
 
 #### 🔨 My recent Pull Requests
+- [Run the operator containers with a read-only root filesystem](https://github.com/backube/snapscheduler/pull/1367) on [backube/snapscheduler](https://github.com/backube/snapscheduler) (today)
+- [chore: update dependencies, MongoDB test images and zizmor-action](https://github.com/FelGel/terraform-provider-mongodb/pull/61) on [FelGel/terraform-provider-mongodb](https://github.com/FelGel/terraform-provider-mongodb) (today)
+- [chore(deps): refresh lock and rebuild the image's runtime stage](https://github.com/placer-labs/okta-mcp-server/pull/63) on [placer-labs/okta-mcp-server](https://github.com/placer-labs/okta-mcp-server) (today)
 - [chore(deps): bump opa and the dump_crds Kubernetes modules](https://github.com/placer-labs/kubechecks/pull/88) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
 - [ci: make ci-complete report failures of all jobs](https://github.com/Project-OSRM/osrm-backend/pull/7922) on [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) (today)
 - [fix(controller): don't crash when syncing an Istio DestinationRule fails](https://github.com/argoproj/argo-rollouts/pull/5360) on [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) (today)
@@ -32,9 +35,6 @@ I'm Ilia, Senior Director of Infrastructure at [Placer.ai](https://www.placer.ai
 - [[kube-prometheus-stack] Delete Prometheus and Alertmanager before the operator on uninstall](https://github.com/prometheus-community/helm-charts/pull/7837) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
 - [[kube-prometheus-stack] Add an experimental agent for control-plane metrics on 127.0.0.1](https://github.com/prometheus-community/helm-charts/pull/7835) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
 - [[prometheus-couchdb-exporter] Fix the Ingress on Kubernetes 1.22+ and remove PSP support](https://github.com/prometheus-community/helm-charts/pull/7834) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (today)
-- [docs: generate an OpenAPI spec for the HTTP API from the parameter parsers](https://github.com/Project-OSRM/osrm-backend/pull/7898) on [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) (2 days ago)
-- [feat(jenkins): reduce the agent role to what the Kubernetes plugin uses](https://github.com/jenkinsci/helm-charts/pull/1971) on [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) (2 days ago)
-- [storageftp: add desired_state to server](https://github.com/GoogleCloudPlatform/magic-modules/pull/21340) on [GoogleCloudPlatform/magic-modules](https://github.com/GoogleCloudPlatform/magic-modules) (2 days ago)
 
 #### 📜 Selected writing
 
