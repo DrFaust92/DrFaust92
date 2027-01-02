@@ -17,23 +17,23 @@ I'm Ilia, Senior Director of Engineering, Infrastructure at [Placer.ai](https://
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - Helm charts for the Argo projects
 
 #### 🔭 Latest releases I've contributed to
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.4.0), today) - Prometheus community Helm charts
-- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.19.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.19.2), today) - Jenkins helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.55.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.55.0), today)
-- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.2](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.2), 1 day ago) - OpenTelemetry Helm Charts
-- [runatlantis/helm-charts](https://github.com/runatlantis/helm-charts) ([atlantis-7.13.1](https://github.com/runatlantis/helm-charts/releases/tag/atlantis-7.13.1), 1 day ago) - Atlantis Helm Chart
+- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) ([0.14.0](https://github.com/DrFaust92/airflow-k8s-operator/releases/tag/0.14.0), today) - A K8s operator to manager airflow resources as custom resources
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.4.0), 1 day ago) - Prometheus community Helm charts
+- [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.19.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.19.2), 1 day ago) - Jenkins helm charts
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.55.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.55.0), 1 day ago)
+- [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.2](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.2), 2 days ago) - OpenTelemetry Helm Charts
 
 #### 🔨 My recent Pull Requests
-- [Run the operator containers with a read-only root filesystem](https://github.com/backube/snapscheduler/pull/1367) on [backube/snapscheduler](https://github.com/backube/snapscheduler) (today)
-- [chore: update dependencies, MongoDB test images and zizmor-action](https://github.com/FelGel/terraform-provider-mongodb/pull/61) on [FelGel/terraform-provider-mongodb](https://github.com/FelGel/terraform-provider-mongodb) (today)
-- [chore(deps): refresh lock and rebuild the image's runtime stage](https://github.com/placer-labs/okta-mcp-server/pull/63) on [placer-labs/okta-mcp-server](https://github.com/placer-labs/okta-mcp-server) (today)
-- [chore(deps): bump opa and the dump_crds Kubernetes modules](https://github.com/placer-labs/kubechecks/pull/88) on [placer-labs/kubechecks](https://github.com/placer-labs/kubechecks) (today)
-- [ci: make ci-complete report failures of all jobs](https://github.com/Project-OSRM/osrm-backend/pull/7922) on [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend) (today)
-- [fix(controller): don't crash when syncing an Istio DestinationRule fails](https://github.com/argoproj/argo-rollouts/pull/5360) on [argoproj/argo-rollouts](https://github.com/argoproj/argo-rollouts) (today)
-- [fix(argo-rollouts)!: drop ConfigMap write permissions for the Gateway API plugin](https://github.com/argoproj/argo-helm/pull/4330) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (today)
-- [[kube-prometheus-stack] Delete Prometheus and Alertmanager before the operator on uninstall](https://github.com/prometheus-community/helm-charts/pull/7837) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
-- [[kube-prometheus-stack] Add an experimental agent for control-plane metrics on 127.0.0.1](https://github.com/prometheus-community/helm-charts/pull/7835) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
-- [[prometheus-couchdb-exporter] Fix the Ingress on Kubernetes 1.22+ and remove PSP support](https://github.com/prometheus-community/helm-charts/pull/7834) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (1 day ago)
+- [chore(chart): release 0.28.1 (app 0.14.0)](https://github.com/DrFaust92/airflow-k8s-operator/pull/139) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [ci: wait for Airflow's admin user before logging in](https://github.com/DrFaust92/airflow-k8s-operator/pull/138) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [fix: count managed resources correctly after a restart](https://github.com/DrFaust92/airflow-k8s-operator/pull/137) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [fix: scale the DAG source check with the operator's memory](https://github.com/DrFaust92/airflow-k8s-operator/pull/136) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [fix: report objects left behind when an old finalizer is dropped](https://github.com/DrFaust92/airflow-k8s-operator/pull/135) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [fix: keep old status records working after an upgrade](https://github.com/DrFaust92/airflow-k8s-operator/pull/134) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [fix: report deletes that give up and keep newer DAG uploads](https://github.com/DrFaust92/airflow-k8s-operator/pull/133) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [fix: handle large specs and upgrades from old releases](https://github.com/DrFaust92/airflow-k8s-operator/pull/132) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (1 day ago)
+- [fix: bound DAG source checks and downloads](https://github.com/DrFaust92/airflow-k8s-operator/pull/131) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (1 day ago)
+- [fix: apply values removed from a spec](https://github.com/DrFaust92/airflow-k8s-operator/pull/130) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (1 day ago)
 
 #### 📜 Selected writing
 
