@@ -17,23 +17,23 @@ I'm Ilia, Senior Director of Engineering, Infrastructure at [Placer.ai](https://
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - Helm charts for the Argo projects
 
 #### 🔭 Latest releases I've contributed to
-- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) ([0.14.0](https://github.com/DrFaust92/airflow-k8s-operator/releases/tag/0.14.0), today) - A K8s operator to manager airflow resources as custom resources
+- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.55.2](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.55.2), today)
+- [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) ([0.15.0](https://github.com/DrFaust92/airflow-k8s-operator/releases/tag/0.15.0), today) - A K8s operator to manager airflow resources as custom resources
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.4.0), 1 day ago) - Prometheus community Helm charts
 - [jenkinsci/helm-charts](https://github.com/jenkinsci/helm-charts) ([jenkins-5.19.2](https://github.com/jenkinsci/helm-charts/releases/tag/jenkins-5.19.2), 1 day ago) - Jenkins helm charts
-- [renovatebot/helm-charts](https://github.com/renovatebot/helm-charts) ([renovate-47.55.0](https://github.com/renovatebot/helm-charts/releases/tag/renovate-47.55.0), 1 day ago)
 - [open-telemetry/opentelemetry-helm-charts](https://github.com/open-telemetry/opentelemetry-helm-charts) ([opentelemetry-collector-0.185.2](https://github.com/open-telemetry/opentelemetry-helm-charts/releases/tag/opentelemetry-collector-0.185.2), 2 days ago) - OpenTelemetry Helm Charts
 
 #### 🔨 My recent Pull Requests
-- [chore(chart): release 0.28.1 (app 0.14.0)](https://github.com/DrFaust92/airflow-k8s-operator/pull/139) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
-- [ci: wait for Airflow's admin user before logging in](https://github.com/DrFaust92/airflow-k8s-operator/pull/138) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
-- [fix: count managed resources correctly after a restart](https://github.com/DrFaust92/airflow-k8s-operator/pull/137) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
-- [fix: scale the DAG source check with the operator's memory](https://github.com/DrFaust92/airflow-k8s-operator/pull/136) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
-- [fix: report objects left behind when an old finalizer is dropped](https://github.com/DrFaust92/airflow-k8s-operator/pull/135) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
-- [fix: keep old status records working after an upgrade](https://github.com/DrFaust92/airflow-k8s-operator/pull/134) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
-- [fix: report deletes that give up and keep newer DAG uploads](https://github.com/DrFaust92/airflow-k8s-operator/pull/133) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
-- [fix: handle large specs and upgrades from old releases](https://github.com/DrFaust92/airflow-k8s-operator/pull/132) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (1 day ago)
-- [fix: bound DAG source checks and downloads](https://github.com/DrFaust92/airflow-k8s-operator/pull/131) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (1 day ago)
-- [fix: apply values removed from a spec](https://github.com/DrFaust92/airflow-k8s-operator/pull/130) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (1 day ago)
+- [fix(chart): accept only the two documented values of scope](https://github.com/DrFaust92/airflow-k8s-operator/pull/146) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [docs(chart): complete the install, upgrade and uninstall instructions](https://github.com/DrFaust92/airflow-k8s-operator/pull/145) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [fix(chart): several installs that Kubernetes rejected](https://github.com/DrFaust92/airflow-k8s-operator/pull/144) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [feat(mcp): support ?toolsets= for OIDC users](https://github.com/placer-labs/langfuse/pull/26) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (today)
+- [chore(chart): release 0.29.1 (app 0.15.0)](https://github.com/DrFaust92/airflow-k8s-operator/pull/143) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [fix: adapt fork changes to upstream v4.108 MCP tasks](https://github.com/placer-labs/langfuse/pull/25) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (today)
+- [chore: sync placer/main with upstream v4.108.0](https://github.com/placer-labs/langfuse/pull/24) on [placer-labs/langfuse](https://github.com/placer-labs/langfuse) (today)
+- [feat: support DAG draining and Airflow 3 run options](https://github.com/DrFaust92/terraform-provider-airflow/pull/142) on [DrFaust92/terraform-provider-airflow](https://github.com/DrFaust92/terraform-provider-airflow) (today)
+- [feat: support draining DAGs (Airflow 3.4)](https://github.com/DrFaust92/airflow-k8s-operator/pull/142) on [DrFaust92/airflow-k8s-operator](https://github.com/DrFaust92/airflow-k8s-operator) (today)
+- [ci: test against Airflow 3.4.1](https://github.com/DrFaust92/terraform-provider-airflow/pull/141) on [DrFaust92/terraform-provider-airflow](https://github.com/DrFaust92/terraform-provider-airflow) (today)
 
 #### 📜 Selected writing
 
